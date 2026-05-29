@@ -38,14 +38,17 @@ RUN apk add --no-cache --virtual .build-deps $PHPIZE_DEPS linux-headers \
     && docker-php-ext-enable swoole \
     && apk del .build-deps
 
-# Set recommended PHP settings
+# Set high-performance PHP settings for Moodle (no restrictive limits)
 RUN { \
         echo 'opcache.enable=1'; \
-        echo 'opcache.memory_consumption=512'; \
-        echo 'opcache.max_accelerated_files=10000'; \
+        echo 'opcache.memory_consumption=1024'; \
+        echo 'opcache.max_accelerated_files=20000'; \
         echo 'opcache.revalidate_freq=2'; \
-        echo 'max_execution_time=600'; \
-        echo 'memory_limit=512M'; \
+        echo 'max_execution_time=0'; \
+        echo 'memory_limit=4G'; \
+        echo 'post_max_size=2G'; \
+        echo 'upload_max_filesize=2G'; \
+        echo 'max_input_vars=10000'; \
     } > /usr/local/etc/php/conf.d/moodle-recommended.ini
 
 WORKDIR /var/www/html

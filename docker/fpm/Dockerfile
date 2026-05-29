@@ -31,17 +31,29 @@ RUN docker-php-ext-configure gd --with-freetype --with-jpeg \
         exif \
         opcache
 
-# Set recommended PHP settings for Moodle
+# Set high-performance PHP settings for Moodle (no restrictive limits)
 RUN { \
         echo 'opcache.enable=1'; \
-        echo 'opcache.memory_consumption=512'; \
-        echo 'opcache.max_accelerated_files=10000'; \
+        echo 'opcache.memory_consumption=1024'; \
+        echo 'opcache.max_accelerated_files=20000'; \
         echo 'opcache.revalidate_freq=2'; \
-        echo 'max_execution_time=600'; \
-        echo 'memory_limit=512M'; \
-        echo 'post_max_size=100M'; \
-        echo 'upload_max_filesize=100M'; \
+        echo 'max_execution_time=0'; \
+        echo 'memory_limit=4G'; \
+        echo 'post_max_size=2G'; \
+        echo 'upload_max_filesize=2G'; \
+        echo 'max_input_vars=10000'; \
     } > /usr/local/etc/php/conf.d/moodle-recommended.ini
+
+# Configure PHP-FPM pool for high performance and prevent deadlocks under load
+RUN { \
+        echo '[www]'; \
+        echo 'pm = dynamic'; \
+        echo 'pm.max_children = 100'; \
+        echo 'pm.start_servers = 10'; \
+        echo 'pm.min_spare_servers = 10'; \
+        echo 'pm.max_spare_servers = 50'; \
+        echo 'pm.max_requests = 1000'; \
+    } > /usr/local/etc/php-fpm.d/z-moodle.conf
 
 WORKDIR /var/www/html
 
