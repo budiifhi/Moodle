@@ -1,0 +1,7 @@
+Caught Throwable: Coding error detected, it must be fixed by a programmer: Inval
+id json in request: Syntax error in /sec/root/moodle/public/lib/ajax/service.php
+ on line 65
+#0 /sec/root/moodle/docker/swoole/swoole_server.php(248): include()
+#1 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#2 {main}

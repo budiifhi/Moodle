@@ -58,6 +58,11 @@ $infomsg = '';
 $errorcode = 0;
 
 // login page requested session test
+if (defined('STDERR')) {
+    fwrite(STDERR, "DEBUG LOGIN INDEX: \$testsession = $testsession, \$USER->id = " . (isset($USER) ? $USER->id : 'NOT_SET') . ", session_id() = " . session_id() . ", \$_SESSION keys = " . json_encode(array_keys($_SESSION ?? [])) . "\n");
+} else {
+    error_log("DEBUG LOGIN INDEX: \$testsession = $testsession, \$USER->id = " . (isset($USER) ? $USER->id : 'NOT_SET') . ", session_id() = " . session_id() . ", \$_SESSION keys = " . json_encode(array_keys($_SESSION ?? [])));
+}
 if ($testsession) {
     if ($testsession == $USER->id) {
         if (isset($SESSION->wantsurl)) {

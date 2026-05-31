@@ -109,9 +109,13 @@ class manager {
         $PERF->sessionlock['start'] = microtime(true);
         self::load_handler();
 
-        // Init the session handler only if everything initialised properly in lib/setup.php file
-        // and the session is actually required.
-        if (empty($DB) or empty($CFG->version) or !defined('NO_MOODLE_COOKIES') or NO_MOODLE_COOKIES or CLI_SCRIPT) {
+        $no_cookies = defined('NO_MOODLE_COOKIES') && NO_MOODLE_COOKIES;
+        if (defined('SWOOLE_SERVER')) {
+            global $uri;
+            $is_minimal = (strpos($uri, 'yui_combo.php') !== false || strpos($uri, 'styles.php') !== false || strpos($uri, 'javascript.php') !== false || strpos($uri, 'image.php') !== false || strpos($uri, 'font.php') !== false);
+            $no_cookies = $is_minimal;
+        }
+        if (empty($DB) or empty($CFG->version) or $no_cookies or CLI_SCRIPT) {
             self::$sessionactive = false;
             self::init_empty_session();
             return;

@@ -1,0 +1,9 @@
+Request Method: POST, Raw Content Length: 139, Raw Content: [{"index":0,"methodn
+ame":"core_output_load_template_with_dependencies","args":{"component":"core","t
+Caught Throwable: Coding error detected, it must be fixed by a programmer: Inval
+id json in request: Syntax error in /sec/root/moodle/public/lib/ajax/service.php
+ on line 65
+#0 /sec/root/moodle/docker/swoole/swoole_server.php(249): include()
+#1 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#2 {main}

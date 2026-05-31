@@ -604,7 +604,13 @@ if (!empty($CFG->earlyprofilingenabled) && !defined('ABORT_AFTER_CONFIG_CANCEL')
 }
 
 // Special support for highly optimised scripts that do not need libraries and DB connection.
-if (defined('ABORT_AFTER_CONFIG')) {
+$abort_after_config = defined('ABORT_AFTER_CONFIG');
+if (defined('SWOOLE_SERVER')) {
+    global $uri;
+    $is_minimal = (strpos($uri, 'yui_combo.php') !== false || strpos($uri, 'styles.php') !== false || strpos($uri, 'javascript.php') !== false || strpos($uri, 'image.php') !== false || strpos($uri, 'font.php') !== false);
+    $abort_after_config = $is_minimal && !defined('ABORT_AFTER_CONFIG_CANCEL');
+}
+if ($abort_after_config) {
     if (!defined('ABORT_AFTER_CONFIG_CANCEL')) {
         // Hide debugging if not enabled in config.php - we do not want to disclose sensitive info.
         error_reporting($CFG->debug);

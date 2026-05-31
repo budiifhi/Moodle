@@ -22,6 +22,7 @@
  * @license   http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
+if (!function_exists('xsendfile')) {
 /**
  * Serve files using the X-Sendfile header.
  *
@@ -91,4 +92,5 @@ function xsendfile($filepath) {
     header("$CFG->xsendfile: $filepath");
 
     return true;
+}
 }

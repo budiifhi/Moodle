@@ -1,0 +1,481 @@
+</body></html>
+</body></html>[2026-05-30 20:39:24 *207231.31]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+</body></html>
+</body></html>[2026-05-30 20:39:24 *207230.30]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+[2026-05-30 20:39:24 $207196.0] WARNING Worker::report_error(): worker(pid=20723
+1, id=31) abnormal exit, status=255, signal=0
+[2026-05-30 20:39:24 $207196.0] WARNING Worker::report_error(): worker(pid=20723
+0, id=30) abnormal exit, status=255, signal=0
+</body></html>
+</body></html>[2026-05-30 20:39:24 *207228.28]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+[2026-05-30 20:39:24 $207196.0] WARNING Worker::report_error(): worker(pid=20722
+8, id=28) abnormal exit, status=255, signal=0
+</body></html>
+</body></html>[2026-05-30 20:39:25 *207226.26]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+</body></html>
+</body></html>[2026-05-30 20:39:25 *207229.29]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+</body></html>
+</body></html>[2026-05-30 20:39:25 *207225.25]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+[2026-05-30 20:39:25 $207196.0] WARNING Worker::report_error(): worker(pid=20722
+6, id=26) abnormal exit, status=255, signal=0
+[2026-05-30 20:39:25 $207196.0] WARNING Worker::report_error(): worker(pid=20722
+9, id=29) abnormal exit, status=255, signal=0
+[2026-05-30 20:39:25 $207196.0] WARNING Worker::report_error(): worker(pid=20722
+5, id=25) abnormal exit, status=255, signal=0
+</body></html>
+</body></html>[2026-05-30 20:39:25 *207316.30]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+</body></html>
+</body></html>[2026-05-30 20:39:25 *207227.27]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+[2026-05-30 20:39:25 $207196.0] WARNING Worker::report_error(): worker(pid=20731
+6, id=30) abnormal exit, status=255, signal=0
+</body></html>
+</body></html>[2026-05-30 20:39:25 *207315.31]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+[2026-05-30 20:39:25 $207196.0] WARNING Worker::report_error(): worker(pid=20722
+7, id=27) abnormal exit, status=255, signal=0
+[2026-05-30 20:39:25 $207196.0] WARNING Worker::report_error(): worker(pid=20731
+5, id=31) abnormal exit, status=255, signal=0
+</body></html>
+</body></html>[2026-05-30 20:39:26 *207224.24]  ERROR
+</body></html>[2026-05-30 20:39:26 *207224.24]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+</body></html>
+</body></html>[2026-05-30 20:39:26 *207317.28]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+[2026-05-30 20:39:26 $207196.0] WARNING Worker::report_error(): worker(pid=20722
+4, id=24) abnormal exit, status=255, signal=0
+[2026-05-30 20:39:26 $207196.0] WARNING Worker::report_error(): worker(pid=20731
+7, id=28) abnormal exit, status=255, signal=0
+</body></html>
+</body></html>[2026-05-30 20:39:26 *207222.22]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+[2026-05-30 20:39:26 $207196.0] WARNING Worker::report_error(): worker(pid=20722
+2, id=22) abnormal exit, status=255, signal=0
+</body></html>
+</body></html>[2026-05-30 20:39:26 *207323.26]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+[2026-05-30 20:39:26 $207196.0] WARNING Worker::report_error(): worker(pid=20732
+3, id=26) abnormal exit, status=255, signal=0
+</body></html>
+</body></html>[2026-05-30 20:39:26 *207221.21]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+[2026-05-30 20:39:26 $207196.0] WARNING Worker::report_error(): worker(pid=20722
+1, id=21) abnormal exit, status=255, signal=0
+</body></html>
+</body></html>[2026-05-30 20:39:26 *207219.19]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+</body></html>
+</body></html>[2026-05-30 20:39:26 *207325.25]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+[2026-05-30 20:39:26 $207196.0] WARNING Worker::report_error(): worker(pid=20721
+9, id=19) abnormal exit, status=255, signal=0
+[2026-05-30 20:39:26 $207196.0] WARNING Worker::report_error(): worker(pid=20732
+5, id=25) abnormal exit, status=255, signal=0
+</body></html>
+</body></html>[2026-05-30 20:39:28 *207328.31]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+</body></html>
+</body></html>[2026-05-30 20:39:28 *207326.30]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+[2026-05-30 20:39:28 $207196.0] WARNING Worker::report_error(): worker(pid=20732
+8, id=31) abnormal exit, status=255, signal=0
+[2026-05-30 20:39:28 $207196.0] WARNING Worker::report_error(): worker(pid=20732
+6, id=30) abnormal exit, status=255, signal=0
+</body></html>
+</body></html>[2026-05-30 20:39:28 *207327.27]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+[2026-05-30 20:39:28 $207196.0] WARNING Worker::report_error(): worker(pid=20732
+7, id=27) abnormal exit, status=255, signal=0
+</body></html>
+</body></html>[2026-05-30 20:39:28 *207336.24]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+[2026-05-30 20:39:28 $207196.0] WARNING Worker::report_error(): worker(pid=20733
+6, id=24) abnormal exit, status=255, signal=0
+</body></html>
+</body></html>[2026-05-30 20:39:28 *207324.29]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+[2026-05-30 20:39:28 $207196.0] WARNING Worker::report_error(): worker(pid=20732
+4, id=29) abnormal exit, status=255, signal=0
+</body></html>
+</body></html>[2026-05-30 20:39:28 *207338.22]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+[2026-05-30 20:39:28 $207196.0] WARNING Worker::report_error(): worker(pid=20733
+8, id=22) abnormal exit, status=255, signal=0
+</body></html>
+</body></html>[2026-05-30 20:39:28 *207343.19]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+[2026-05-30 20:39:28 $207196.0] WARNING Worker::report_error(): worker(pid=20734
+3, id=19) abnormal exit, status=255, signal=0
+</body></html>
+</body></html>[2026-05-30 20:39:28 *207340.21]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+[2026-05-30 20:39:28 $207196.0] WARNING Worker::report_error(): worker(pid=20734
+0, id=21) abnormal exit, status=255, signal=0
+</body></html>
+</body></html>[2026-05-30 20:39:30 *207344.25]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+[2026-05-30 20:39:30 $207196.0] WARNING Worker::report_error(): worker(pid=20734
+4, id=25) abnormal exit, status=255, signal=0
+</body></html>
+</body></html>[2026-05-30 20:39:30 *207351.31]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+[2026-05-30 20:39:30 $207196.0] WARNING Worker::report_error(): worker(pid=20735
+1, id=31) abnormal exit, status=255, signal=0
+</body></html>
+</body></html>[2026-05-30 20:39:30 *207339.26]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+[2026-05-30 20:39:30 $207196.0] WARNING Worker::report_error(): worker(pid=20733
+9, id=26) abnormal exit, status=255, signal=0
+</body></html>
+</body></html>[2026-05-30 20:39:30 *207353.27]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+[2026-05-30 20:39:30 $207196.0] WARNING Worker::report_error(): worker(pid=20735
+3, id=27) abnormal exit, status=255, signal=0
+</body></html>
+</body></html>[2026-05-30 20:39:30 *207352.30]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+</body></html>
+</body></html>[2026-05-30 20:39:30 *207337.28]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+[2026-05-30 20:39:30 $207196.0] WARNING Worker::report_error(): worker(pid=20735
+2, id=30) abnormal exit, status=255, signal=0
+[2026-05-30 20:39:30 $207196.0] WARNING Worker::report_error(): worker(pid=20733
+7, id=28) abnormal exit, status=255, signal=0
+</body></html>
+</body></html></body></html>
+</body></html></body></html>[2026-05-30 20:39:30 *207355.29]    ERROR   php_swoo
+le_server_rshutdown() (ERRNO 503): Fatal error: Uncaught Error: Call to undefine
+d method pgsql_native_moodle_database::is_connected() in /sec/root/moodle/docker
+/swoole/swoole_server.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+[2026-05-30 20:39:30 *207354.24]        ERROR   php_swoole_server_rshutdown() (E
+RRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_native_mo
+odle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_server.ph
+p:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+</body></html>
+</body></html>[2026-05-30 20:39:30 *207218.18]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+[2026-05-30 20:39:31 $207196.0] WARNING Worker::report_error(): worker(pid=20735
+5, id=29) abnormal exit, status=255, signal=0
+[2026-05-30 20:39:31 $207196.0] WARNING Worker::report_error(): worker(pid=20721
+8, id=18) abnormal exit, status=255, signal=0
+[2026-05-30 20:39:31 $207196.0] WARNING Worker::report_error(): worker(pid=20735
+4, id=24) abnormal exit, status=255, signal=0
+</body></html>
+</body></html>[2026-05-30 20:39:31 *207357.22]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+[2026-05-30 20:39:31 $207196.0] WARNING Worker::report_error(): worker(pid=20735
+7, id=22) abnormal exit, status=255, signal=0
+</body></html>
+</body></html>[2026-05-30 20:39:32 *207360.21]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+</body></html>
+</body></html>[2026-05-30 20:39:32 *207369.25]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+[2026-05-30 20:39:32 $207196.0] WARNING Worker::report_error(): worker(pid=20736
+0, id=21) abnormal exit, status=255, signal=0
+</body></html>
+</body></html>[2026-05-30 20:39:32 *207372.27]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+[2026-05-30 20:39:32 $207196.0] WARNING Worker::report_error(): worker(pid=20736
+9, id=25) abnormal exit, status=255, signal=0
+</body></html>
+</body></html>[2026-05-30 20:39:32 *207371.26]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+</body></html>
+</body></html>[2026-05-30 20:39:32 *207374.28]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+[2026-05-30 20:39:32 $207196.0] WARNING Worker::report_error(): worker(pid=20737
+2, id=27) abnormal exit, status=255, signal=0
+[2026-05-30 20:39:32 $207196.0] WARNING Worker::report_error(): worker(pid=20737
+1, id=26) abnormal exit, status=255, signal=0
+[2026-05-30 20:39:32 $207196.0] WARNING Worker::report_error(): worker(pid=20737
+4, id=28) abnormal exit, status=255, signal=0
+</body></html>
+</body></html>[2026-05-30 20:39:32 *207375.29]  ERROR   php_swoole_server_rshutd
+own() (ERRNO 503): Fatal error: Uncaught Error: Call to undefined method pgsql_n
+ative_moodle_database::is_connected() in /sec/root/moodle/docker/swoole/swoole_s
+erver.php:138
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:25}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 138
+[2026-05-30 20:39:32 $207196.0] WARNING Worker::report_error(): worker(pid=20737
+5, id=29) abnormal exit, status=255, signal=0

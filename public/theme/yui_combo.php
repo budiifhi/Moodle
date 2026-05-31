@@ -27,6 +27,88 @@
 // comment out when debugging or better look into error log!
 define('NO_DEBUG_DISPLAY', true);
 
+if (!function_exists('combo_send_cached')) {
+/**
+ * Send the JavaScript cached
+ * @param string $content
+ * @param string $mimetype
+ * @param string $etag
+ * @param int $lastmodified
+ */
+function combo_send_cached($content, $mimetype, $etag, $lastmodified) {
+    $lifetime = 60*60*24*360; // 1 year, we do not change YUI versions often, there are a few custom yui modules
+
+    header('Content-Disposition: inline; filename="combo"');
+    header('Last-Modified: '. gmdate('D, d M Y H:i:s', $lastmodified) .' GMT');
+    header('Expires: '. gmdate('D, d M Y H:i:s', time() + $lifetime) .' GMT');
+    header('Pragma: ');
+    header('Cache-Control: public, max-age='.$lifetime.', immutable');
+    header('Accept-Ranges: none');
+    header('Content-Type: '.$mimetype);
+    header('Etag: "'.$etag.'"');
+    if (!min_enable_zlib_compression()) {
+        header('Content-Length: '.strlen($content));
+    }
+
+    echo $content;
+    die;
+}
+
+/**
+ * Send the JavaScript uncached
+ * @param string $content
+ * @param string $mimetype
+ */
+function combo_send_uncached($content, $mimetype) {
+    header('Content-Disposition: inline; filename="combo"');
+    header('Last-Modified: '. gmdate('D, d M Y H:i:s', time()) .' GMT');
+    header('Expires: '. gmdate('D, d M Y H:i:s', time() + 2) .' GMT');
+    header('Pragma: ');
+    header('Accept-Ranges: none');
+    header('Content-Type: '.$mimetype);
+    if (!min_enable_zlib_compression()) {
+        header('Content-Length: '.strlen($content));
+    }
+
+    echo $content;
+    die;
+}
+
+function combo_not_found($message = '') {
+    header('HTTP/1.0 404 not found');
+    if ($message) {
+        echo $message;
+    } else {
+        echo 'Combo resource not found, sorry.';
+    }
+    die;
+}
+
+function combo_params() {
+    if (isset($_SERVER['QUERY_STRING']) and strpos($_SERVER['QUERY_STRING'], 'file=/') === 0) {
+        // url rewriting
+        $slashargument = substr($_SERVER['QUERY_STRING'], 6);
+        return array($slashargument, true);
+
+    } else if (isset($_SERVER['REQUEST_URI']) and strpos($_SERVER['REQUEST_URI'], '?') !== false) {
+        $parts = explode('?', $_SERVER['REQUEST_URI'], 2);
+        return array($parts[1], false);
+
+    } else if (isset($_SERVER['QUERY_STRING']) and strpos($_SERVER['QUERY_STRING'], '?') !== false) {
+        // note: buggy or misconfigured IIS does return the query string in REQUEST_URI
+        return array($_SERVER['QUERY_STRING'], false);
+
+    } else if ($slashargument = min_get_slash_argument(false)) {
+        $slashargument = ltrim($slashargument, '/');
+        return array($slashargument, true);
+
+    } else {
+        // unsupported server, sorry!
+        combo_not_found('Unsupported server - query string can not be determined, try disabling YUI combo loading in admin settings.');
+    }
+}
+}
+
 // we need just the values from config.php and minlib.php
 define('ABORT_AFTER_CONFIG', true);
 require('../config.php'); // this stops immediately at the beginning of lib/setup.php
@@ -376,82 +458,3 @@ if ($cache) {
 }
 
 
-/**
- * Send the JavaScript cached
- * @param string $content
- * @param string $mimetype
- * @param string $etag
- * @param int $lastmodified
- */
-function combo_send_cached($content, $mimetype, $etag, $lastmodified) {
-    $lifetime = 60*60*24*360; // 1 year, we do not change YUI versions often, there are a few custom yui modules
-
-    header('Content-Disposition: inline; filename="combo"');
-    header('Last-Modified: '. gmdate('D, d M Y H:i:s', $lastmodified) .' GMT');
-    header('Expires: '. gmdate('D, d M Y H:i:s', time() + $lifetime) .' GMT');
-    header('Pragma: ');
-    header('Cache-Control: public, max-age='.$lifetime.', immutable');
-    header('Accept-Ranges: none');
-    header('Content-Type: '.$mimetype);
-    header('Etag: "'.$etag.'"');
-    if (!min_enable_zlib_compression()) {
-        header('Content-Length: '.strlen($content));
-    }
-
-    echo $content;
-    die;
-}
-
-/**
- * Send the JavaScript uncached
- * @param string $content
- * @param string $mimetype
- */
-function combo_send_uncached($content, $mimetype) {
-    header('Content-Disposition: inline; filename="combo"');
-    header('Last-Modified: '. gmdate('D, d M Y H:i:s', time()) .' GMT');
-    header('Expires: '. gmdate('D, d M Y H:i:s', time() + 2) .' GMT');
-    header('Pragma: ');
-    header('Accept-Ranges: none');
-    header('Content-Type: '.$mimetype);
-    if (!min_enable_zlib_compression()) {
-        header('Content-Length: '.strlen($content));
-    }
-
-    echo $content;
-    die;
-}
-
-function combo_not_found($message = '') {
-    header('HTTP/1.0 404 not found');
-    if ($message) {
-        echo $message;
-    } else {
-        echo 'Combo resource not found, sorry.';
-    }
-    die;
-}
-
-function combo_params() {
-    if (isset($_SERVER['QUERY_STRING']) and strpos($_SERVER['QUERY_STRING'], 'file=/') === 0) {
-        // url rewriting
-        $slashargument = substr($_SERVER['QUERY_STRING'], 6);
-        return array($slashargument, true);
-
-    } else if (isset($_SERVER['REQUEST_URI']) and strpos($_SERVER['REQUEST_URI'], '?') !== false) {
-        $parts = explode('?', $_SERVER['REQUEST_URI'], 2);
-        return array($parts[1], false);
-
-    } else if (isset($_SERVER['QUERY_STRING']) and strpos($_SERVER['QUERY_STRING'], '?') !== false) {
-        // note: buggy or misconfigured IIS does return the query string in REQUEST_URI
-        return array($_SERVER['QUERY_STRING'], false);
-
-    } else if ($slashargument = min_get_slash_argument(false)) {
-        $slashargument = ltrim($slashargument, '/');
-        return array($slashargument, true);
-
-    } else {
-        // unsupported server, sorry!
-        combo_not_found('Unsupported server - query string can not be determined, try disabling YUI combo loading in admin settings.');
-    }
-}

@@ -28,4 +28,4 @@ if (!file_exists($configfile)) {
     die;
 }
 
-require_once($configfile);
+require($configfile);

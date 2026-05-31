@@ -1,0 +1,3085 @@
+Request Method: GET, Raw Content Length: 0, Raw Content:
+Request Method: POST, Raw Content Length: 139, Raw Content: [{"index":0,"methodn
+ame":"core_output_load_template_with_dependencies","args":{"component":"core","t
+[2026-05-30 20:50:04 *208565.30]        ERROR   php_swoole_server_rshutdown() (E
+RRNO 503): Fatal error: Uncaught Error: Call to a member function cookie() on ar
+ray in /sec/root/moodle/docker/swoole/swoole_server.php:464
+Stack trace:
+#0 [internal function]: {closure:/sec/root/moodle/docker/swoole/swoole_server.ph
+p:120}()
+#1 {main}
+  thrown in /sec/root/moodle/docker/swoole/swoole_server.php on line 464
+[2026-05-30 20:50:04 $208531.0] WARNING Worker::report_error(): worker(pid=20856
+5, id=30) abnormal exit, status=255, signal=0
+<!DOCTYPE html>
+
+<html  dir="ltr" lang="en" xml:lang="en">
+<head>
+    <title>Notifications | Administration | LMS</title>
+    <link rel="shortcut icon" href="http://localhost:8080/theme/image.php/boost/
+theme/1780134062/favicon" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="keywords" content="moodle, Notifications | Administration | LMS" />
+<link rel="stylesheet" type="text/css" href="http://localhost:8080/theme/yui_com
+bo.php?rollup/3.18.1/yui-moodlesimple-min.css" /><script id="firstthemesheet" ty
+pe="text/css">/** Required in order to fix style inclusion problems in IE with Y
+UI **/</script><link rel="stylesheet" type="text/css" href="http://localhost:808
+0/theme/styles.php/boost/1780134062_1/all" />
+<script>
+//<![CDATA[
+var M = {}; M.yui = {};
+M.pageloadstarttime = new Date();
+M.cfg = {"wwwroot":"http:\/\/localhost:8080","apibase":"http:\/\/localhost:8080\
+/r.php\/api","homeurl":{},"sesskey":"HEWGqNpezz","sessiontimeout":"28800","sessi
+ontimeoutwarning":"1200","themerev":"1780134062","slasharguments":1,"theme":"boo
+st","iconsystemmodule":"core\/icon_system_fontawesome","jsrev":"1780134062","adm
+in":"admin","svgicons":true,"usertimezone":"Europe\/London","language":"en","cou
+rseId":1,"courseContextId":2,"contextid":1,"contextInstanceId":0,"langrev":17801
+34062,"templaterev":"1780134062","siteId":1,"userId":2,"deprecationignorelist":[
+],"traceId":null};var yui1ConfigFn = function(me) {if(/-skin|reset|fonts|grids|b
+ase/.test(me.name)){me.type='css';me.path=me.path.replace(/\.js/,'.css');me.path
+=me.path.replace(/\/yui2-skin/,'/assets/skins/sam/yui2-skin')}};
+var yui2ConfigFn = function(me) {var parts=me.name.replace(/^moodle-/,'').split(
+'-'),component=parts.shift(),module=parts[0],min='-min';if(/-(skin|core)$/.test(
+me.name)){parts.pop();me.type='css';min=''}
+if(module){var filename=parts.join('-');me.path=component+'/'+module+'/'+filenam
+e+min+'.'+me.type}else{me.path=component+'/'+component+'.'+me.type}};
+YUI_config = {"debug":false,"base":"http:\/\/localhost:8080\/lib\/yuilib\/3.18.1
+\/","comboBase":"http:\/\/localhost:8080\/theme\/yui_combo.php?","combine":true,
+"filter":null,"insertBefore":"firstthemesheet","groups":{"yui2":{"base":"http:\/
+\/localhost:8080\/lib\/yuilib\/2in3\/2.9.0\/build\/","comboBase":"http:\/\/local
+host:8080\/theme\/yui_combo.php?","combine":true,"ext":false,"root":"2in3\/2.9.0
+\/build\/","patterns":{"yui2-":{"group":"yui2","configFn":yui1ConfigFn}}},"moodl
+e":{"name":"moodle","base":"http:\/\/localhost:8080\/theme\/yui_combo.php?m\/178
+0134062\/","combine":true,"comboBase":"http:\/\/localhost:8080\/theme\/yui_combo
+.php?","ext":false,"root":"m\/1780134062\/","patterns":{"moodle-":{"group":"mood
+le","configFn":yui2ConfigFn}},"filter":null,"modules":{"moodle-core-actionmenu":
+{"requires":["base","event","node-event-simulate"]},"moodle-core-blocks":{"requi
+res":["base","node","io","dom","dd","dd-scroll","moodle-core-dragdrop","moodle-c
+ore-notification"]},"moodle-core-chooserdialogue":{"requires":["base","panel","m
+oodle-core-notification"]},"moodle-core-dragdrop":{"requires":["base","node","io
+","dom","dd","event-key","event-focus","moodle-core-notification"]},"moodle-core
+-event":{"requires":["event-custom"]},"moodle-core-handlebars":{"condition":{"tr
+igger":"handlebars","when":"after"}},"moodle-core-lockscroll":{"requires":["plug
+in","base-build"]},"moodle-core-maintenancemodetimer":{"requires":["base","node"
+]},"moodle-core-notification":{"requires":["moodle-core-notification-dialogue","
+moodle-core-notification-alert","moodle-core-notification-exception","moodle-cor
+e-notification-ajaxexception"]},"moodle-core-notification-dialogue":{"requires":
+["base","node","panel","escape","event-key","dd-plugin","moodle-core-widget-focu
+safterclose","moodle-core-lockscroll"]},"moodle-core-notification-alert":{"requi
+res":["moodle-core-notification-dialogue"]},"moodle-core-notification-exception"
+:{"requires":["moodle-core-notification-dialogue"]},"moodle-core-notification-aj
+axexception":{"requires":["moodle-core-notification-dialogue"]},"moodle-core_ava
+ilability-form":{"requires":["base","node","event","event-delegate","panel","moo
+dle-core-notification-dialogue","json"]},"moodle-course-categoryexpander":{"requ
+ires":["node","event-key"]},"moodle-course-dragdrop":{"requires":["base","node",
+"io","dom","dd","dd-scroll","moodle-core-dragdrop","moodle-core-notification","m
+oodle-course-coursebase","moodle-course-util"]},"moodle-course-management":{"req
+uires":["base","node","io-base","moodle-core-notification-exception","json-parse
+","dd-constrain","dd-proxy","dd-drop","dd-delegate","node-event-delegate"]},"moo
+dle-course-util":{"requires":["node"],"use":["moodle-course-util-base"],"submodu
+les":{"moodle-course-util-base":{},"moodle-course-util-section":{"requires":["no
+de","moodle-course-util-base"]},"moodle-course-util-cm":{"requires":["node","moo
+dle-course-util-base"]}}},"moodle-form-dateselector":{"requires":["base","node",
+"overlay","calendar"]},"moodle-form-shortforms":{"requires":["node","base","sele
+ctor-css3","moodle-core-event"]},"moodle-question-searchform":{"requires":["base
+","node"]},"moodle-availability_completion-form":{"requires":["base","node","eve
+nt","moodle-core_availability-form"]},"moodle-availability_date-form":{"requires
+":["base","node","event","io","moodle-core_availability-form"]},"moodle-availabi
+lity_grade-form":{"requires":["base","node","event","moodle-core_availability-fo
+rm"]},"moodle-availability_group-form":{"requires":["base","node","event","moodl
+e-core_availability-form"]},"moodle-availability_grouping-form":{"requires":["ba
+se","node","event","moodle-core_availability-form"]},"moodle-availability_profil
+e-form":{"requires":["base","node","event","moodle-core_availability-form"]},"mo
+odle-mod_assign-history":{"requires":["node","transition"]},"moodle-mod_quiz-aut
+osave":{"requires":["base","node","event","event-valuechange","node-event-delega
+te","io-form","datatype-date-format"]},"moodle-mod_quiz-dragdrop":{"requires":["
+base","node","io","dom","dd","dd-scroll","moodle-core-dragdrop","moodle-core-not
+ification","moodle-mod_quiz-quizbase","moodle-mod_quiz-util-base","moodle-mod_qu
+iz-util-page","moodle-mod_quiz-util-slot","moodle-course-util"]},"moodle-mod_qui
+z-modform":{"requires":["base","node","event"]},"moodle-mod_quiz-questionchooser
+":{"requires":["moodle-core-chooserdialogue","moodle-mod_quiz-util","querystring
+-parse"]},"moodle-mod_quiz-quizbase":{"requires":["base","node"]},"moodle-mod_qu
+iz-toolboxes":{"requires":["base","node","event","event-key","io","moodle-mod_qu
+iz-quizbase","moodle-mod_quiz-util-slot","moodle-core-notification-ajaxexception
+"]},"moodle-mod_quiz-util":{"requires":["node","moodle-core-actionmenu"],"use":[
+"moodle-mod_quiz-util-base"],"submodules":{"moodle-mod_quiz-util-base":{},"moodl
+e-mod_quiz-util-slot":{"requires":["node","moodle-mod_quiz-util-base"]},"moodle-
+mod_quiz-util-page":{"requires":["node","moodle-mod_quiz-util-base"]}}},"moodle-
+message_airnotifier-toolboxes":{"requires":["base","node","io"]},"moodle-report_
+eventlist-eventfilter":{"requires":["base","event","node","node-event-delegate",
+"datatable","autocomplete","autocomplete-filters"]},"moodle-report_loglive-fetch
+logs":{"requires":["base","event","node","io","node-event-delegate"]},"moodle-gr
+adereport_history-userselector":{"requires":["escape","event-delegate","event-ke
+y","handlebars","io-base","json-parse","moodle-core-notification-dialogue"]},"mo
+odle-qbank_editquestion-chooser":{"requires":["moodle-core-chooserdialogue"]},"m
+oodle-tool_lp-dragdrop-reorder":{"requires":["moodle-core-dragdrop"]},"moodle-as
+signfeedback_editpdf-editor":{"requires":["base","event","node","io","graphics",
+"json","event-move","event-resize","transition","querystring-stringify-simple","
+moodle-core-notification-dialog","moodle-core-notification-alert","moodle-core-n
+otification-warning","moodle-core-notification-exception","moodle-core-notificat
+ion-ajaxexception"]}}},"gallery":{"name":"gallery","base":"http:\/\/localhost:80
+80\/lib\/yuilib\/gallery\/","combine":true,"comboBase":"http:\/\/localhost:8080\
+/theme\/yui_combo.php?","ext":false,"root":"gallery\/1780134062\/","patterns":{"
+gallery-":{"group":"gallery"}}}},"modules":{"core_filepicker":{"name":"core_file
+picker","fullpath":"http:\/\/localhost:8080\/lib\/javascript.php\/1780134062\/re
+pository\/filepicker.js","requires":["base","node","node-event-simulate","json",
+"async-queue","io-base","io-upload-iframe","io-form","yui2-treeview","panel","co
+okie","datatable","datatable-sort","resize-plugin","dd-plugin","escape","moodle-
+core_filepicker","moodle-core-notification-dialogue"]},"core_comment":{"name":"c
+ore_comment","fullpath":"http:\/\/localhost:8080\/lib\/javascript.php\/178013406
+2\/comment\/comment.js","requires":["base","io-base","node","json","yui2-animati
+on","overlay","escape"]}},"logInclude":[],"logExclude":[],"logLevel":null};
+M.yui.loader = {modules: {}};
+
+//]]>
+</script>
+<script type="importmap">{
+    "imports": {
+        "@moodle/lms/": "http://localhost:8080/r.php/core/esm/1780134062/@moodle
+/lms/",
+        "@moodlehq/design-system": "http://localhost:8080/r.php/core/esm/1780134
+062/@moodlehq/design-system",
+        "react": "http://localhost:8080/r.php/core/esm/1780134062/react",
+        "react/": "http://localhost:8080/r.php/core/esm/1780134062/react/",
+        "react-dom": "http://localhost:8080/r.php/core/esm/1780134062/react-dom"
+,
+        "react-dom/": "http://localhost:8080/r.php/core/esm/1780134062/react-dom
+/"
+    }
+}</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body  id="page-admin-index" class="format-site admin path-admin chrome dir-ltr
+lang-en yui-skin-sam yui3-skin-sam localhost--8080 pagelayout-admin course-1 con
+text-1 editing theme uses-drawers drawer-open-index">
+<div class="toast-wrapper mx-auto py-0 fixed-top" role="status" aria-live="polit
+e"></div>
+<div id="page-wrapper" class="d-print-block">
+
+    <div>
+    <a class="visually-hidden-focusable" href="#maincontent">Skip to main conten
+t</a>
+</div><script src="http://localhost:8080/lib/javascript.php/1780134062/lib/polyf
+ills/polyfill.js"></script>
+<script src="http://localhost:8080/theme/yui_combo.php?rollup/3.18.1/yui-moodles
+imple-min.js"></script><script src="http://localhost:8080/lib/javascript.php/178
+0134062/lib/javascript-static.js"></script>
+<script type="module" src="http://localhost:8080/r.php/core/esm/1780134062/@mood
+le/lms/core/react_autoinit"></script>
+<script>
+//<![CDATA[
+document.body.className += ' jsenabled';
+//]]>
+</script>
+
+
+
+    <nav class="navbar fixed-top bg-body navbar-expand" aria-label="Site navigat
+ion">
+        <div class="container-fluid">
+            <button class="navbar-toggler aabtn d-block d-md-none px-1 my-1 bord
+er-0" data-toggler="drawers" data-action="toggle" data-target="theme_boost-drawe
+rs-primary">
+                <span class="navbar-toggler-icon"></span>
+                <span class="visually-hidden">Side panel</span>
+            </button>
+
+            <a href="http://localhost:8080/my/" class="navbar-brand d-none d-md-
+flex align-items-center m-0 me-4 p-0 aabtn">
+
+                    LMS
+            </a>
+                <div class="primary-navigation">
+                    <nav class="moremenu navigation">
+                        <ul id="moremenu-6a1b4d7ce9c22-navbar-nav" role="menubar
+" class="nav more-nav navbar-nav">
+                                    <li data-key="myhome" class="nav-item" role=
+"none" data-forceintomoremenu="false">
+                                                <a role="menuitem" class="nav-li
+nk  "
+                                                    href="http://localhost:8080/
+my/"
+
+
+                                                    data-disableactive="true"
+                                                    tabindex="-1"
+                                                >
+                                                    Dashboard
+                                                </a>
+                                    </li>
+                                    <li data-key="siteadminnode" class="nav-item
+" role="none" data-forceintomoremenu="false">
+                                                <a role="menuitem" class="nav-li
+nk active "
+                                                    href="http://localhost:8080/
+admin/search.php"
+
+                                                    aria-current="true"
+                                                    data-disableactive="true"
+
+                                                >
+                                                    Site administration
+                                                </a>
+                                    </li>
+                            <li role="none" class="nav-item dropdown dropdownmor
+emenu d-none" data-region="morebutton">
+                                <a class="dropdown-toggle nav-link " href="#" id
+="moremenu-dropdown-6a1b4d7ce9c22" role="menuitem" data-bs-toggle="dropdown" ari
+a-haspopup="true" aria-expanded="false" tabindex="-1">
+                                    More
+                                </a>
+                                <ul class="dropdown-menu dropdown-menu-start" da
+ta-region="moredropdown" aria-labelledby="moremenu-dropdown-6a1b4d7ce9c22" role=
+"menu">
+                                </ul>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+
+
+            <div id="usernavigation" class="navbar-nav ms-auto h-100">
+                <form action="http://localhost:8080/editmode.php" method="post"
+class="d-flex align-items-center editmode-switch-form ms-2">
+    <div class="input-group">
+        <label class="me-2 mb-0 form-check-label text-primary" for="6a1b4d7d13c4
+d6a1b4d7cdd44810-editingswitch">
+            Edit mode
+        </label>
+        <div class="form-check form-switch">
+            <input type="checkbox" name="setmode" checked class="form-check-inpu
+t" id="6a1b4d7d13c4d6a1b4d7cdd44810-editingswitch" data-context="1" data-pageurl
+="http://localhost:8080/admin/index.php">
+            <span class="form-check-label">&nbsp;</span>
+        </div>
+    </div>
+    <input type="hidden" name="sesskey" value="HEWGqNpezz">
+    <input type="hidden" name="pageurl" value="http://localhost:8080/admin/index
+.php">
+    <input type="hidden" name="context" value="1">
+    <noscript>
+        <input type="submit" value="Set mode">
+    </noscript>
+</form>
+                <div class="popover-region collapsed popover-region-notification
+s"
+    id="nav-notification-popover-container" data-userid="2"
+    data-region="popover-region">
+    <div class="popover-region-toggle nav-link icon-no-margin"
+        data-region="popover-region-toggle"
+        aria-controls="popover-region-container-6a1b4d7d1882f6a1b4d7cdd44811"
+        aria-haspopup="true"
+        aria-expanded="false"
+        aria-label=" Show notification window with no new notifications   "
+        title=" Show notification window with no new notifications   "
+        tabindex="0"
+        role="button">
+                <i class="icon fa fa-bell fa-fw " aria-hidden="true" ></i>
+        <div
+            class="count-container hidden"
+            data-region="count-container"
+            aria-hidden=true
+        >
+            0
+        </div>
+
+    </div>
+    <div         aria-modal="true"
+        tabindex="-1"
+
+        id="popover-region-container-6a1b4d7d1882f6a1b4d7cdd44811"
+        class="popover-region-container"
+        data-region="popover-region-container"
+        aria-hidden="true"
+        aria-label="Notification window"
+        role="dialog">
+        <div class="popover-region-header-container">
+            <h3 class="popover-region-header-text" data-region="popover-region-h
+eader-text">Notifications</h3>
+            <div class="popover-region-header-actions" data-region="popover-regi
+on-header-actions">        <a class="mark-all-read-button btn btn-sm btn-link m-
+0 py-0 icon-no-margin"
+           href="#"
+           title="Mark all as read"
+           data-action="mark-all-read"
+           role="button"
+           aria-label="Mark all as read">
+            <span class="normal-icon"><i class="icon fa fa-check fa-fw " aria-hi
+dden="true" ></i></span>
+            <span class="loading-icon icon-no-margin ">
+                <i class="icon fa fa-spinner fa-spin fa-fw "  title="Loading" ro
+le="img" aria-label="Loading"></i>
+            </span>
+            <span aria-live="polite" class="visually-hidden" data-region="notifi
+cation-read-feedback"></span>
+        </a>
+            <a href="http://localhost:8080/message/notificationpreferences.php"
+               title="Notification preferences"
+               aria-label="Notification preferences"
+               class="btn btn-sm btn-link m-0 py-0 icon-no-margin" >
+                <i class="icon fa fa-gear fa-fw " aria-hidden="true" ></i></a>
+        <button type="button" class="btn btn-sm btn-link m-0 py-0 icon-no-margin
+" aria-label="Close" title="Close" data-action="close-notification-popover">
+            <i class="icon fa fa-xmark fa-fw " aria-hidden="true" ></i>
+        </button>
+</div>
+        </div>
+        <div class="popover-region-content-container" data-region="popover-regio
+n-content-container">
+            <div class="popover-region-content" data-region="popover-region-cont
+ent">
+                        <div class="all-notifications"
+            data-region="all-notifications"
+            role="log"
+            aria-busy="false"
+            aria-atomic="false"
+            aria-relevant="additions"></div>
+        <div class="empty-message" tabindex="0" data-region="empty-message">You
+have no notifications</div>
+
+            </div>
+            <span class="loading-icon icon-no-margin ">
+                <i class="icon fa fa-spinner fa-spin fa-fw "  title="Loading" ro
+le="img" aria-label="Loading"></i>
+            </span>
+        </div>
+                <a class="see-all-link"
+                    href="http://localhost:8080/message/output/popup/notificatio
+ns.php">
+                    <div class="popover-region-footer-container">
+                        <div class="popover-region-seeall-text">See all</div>
+                    </div>
+                </a>
+    </div>
+</div><div class="popover-region collapsed" data-region="popover-region-messages
+">
+    <a
+        id="message-drawer-toggle-6a1b4d7d1a0a16a1b4d7cdd44812"
+        class="nav-link popover-region-toggle position-relative icon-no
+        class="nav-link popover-region-toggle position-relative icon-no-margin"
+        href="#"
+        aria-label="Toggle messaging drawer"
+        title="Toggle messaging drawer"
+        role="button"
+        aria-expanded="false"
+        aria-describedby="unread-messages-count-6a1b4d7d1a0a16a1b4d7cdd44812"
+    >
+        <i class="icon fa fa-message fa-fw " aria-hidden="true" ></i>
+        <div
+            class="count-container hidden"
+            data-region="count-container"
+        >
+            <span aria-hidden="true">0</span>
+            <span class="visually-hidden" id="unread-messages-count-6a1b4d7d1a0a
+16a1b4d7cdd44812">There are 0 unread conversations</span>
+        </div>
+    </a>
+    <span class="visually-hidden-focusable" data-region="jumpto" tabindex="-1"><
+/span>
+</div>
+                    <div class="divider border-start h-75 align-self-center mx-1
+"></div>
+                    <div class="d-flex align-items-stretch usermenu-container" d
+ata-region="usermenu">
+                        <div class="usermenu">
+                                <div class="dropdown show">
+                                    <a href="#" role="button" id="user-menu-togg
+le" data-bs-toggle="dropdown" aria-label="User menu"
+                                       aria-haspopup="true" aria-controls="user-
+action-menu" class="btn dropdown-toggle">
+                                        <span class="userbutton">
+                                            <span class="avatars">
+                                                    <span class="avatar current"
+>
+                                                        <span class="userinitial
+s size-35" title="Admin User" aria-label="Admin User" role="img">AU</span>
+                                                    </span>
+                                            </span>
+                                        </span>
+                                    </a>
+                                    <div id="user-action-menu" class="dropdown-m
+enu dropdown-menu-end">
+                                        <div id="usermenu-carousel" class="carou
+sel slide" data-touch="false" data-interval="false" data-keyboard="false">
+                                            <div class="carousel-inner">
+                                                <div id="carousel-item-main" cla
+ss="carousel-item active" role="menu" tabindex="-1" aria-label="User">
+                                                            <a href="http://loca
+lhost:8080/user/profile.php" class="dropdown-item" role="menuitem" tabindex="-1"
+>
+
+                                                                Profile
+                                                            </a>
+
+                                                            <a href="http://loca
+lhost:8080/grade/report/overview/index.php" class="dropdown-item" role="menuitem
+" tabindex="-1">
+
+                                                                Grades
+                                                            </a>
+
+                                                            <a href="http://loca
+lhost:8080/calendar/view.php?view=month" class="dropdown-item" role="menuitem" t
+abindex="-1">
+
+                                                                Calendar
+                                                            </a>
+
+                                                            <a href="http://loca
+lhost:8080/user/files.php" class="dropdown-item" role="menuitem" tabindex="-1">
+
+                                                                Private files
+                                                            </a>
+
+                                                            <a href="http://loca
+lhost:8080/reportbuilder/index.php" class="dropdown-item" role="menuitem" tabind
+ex="-1">
+
+                                                                Reports
+                                                            </a>
+
+                                                        <div class="dropdown-div
+ider"></div>
+                                                            <a href="http://loca
+lhost:8080/user/preferences.php" class="dropdown-item" role="menuitem" tabindex=
+"-1">
+
+                                                                Preferences
+                                                            </a>
+
+                                                            <a href="http://loca
+lhost:8080/course/switchrole.php?id=1&amp;switchrole=-1&amp;returnurl=%2Fadmin%2
+Findex.php" class="dropdown-item" role="menuitem" tabindex="-1">
+
+                                                                Switch role to..
+.
+                                                            </a>
+                                                        <div class="dropdown-div
+ider"></div>
+                                                            <a href="http://loca
+lhost:8080/login/logout.php?sesskey=HEWGqNpezz" class="dropdown-item" role="menu
+item" tabindex="-1">
+
+                                                                Log out
+                                                            </a>
+
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                        </div>
+                    </div>
+            </div>
+        </div>
+    </nav>
+
+
+<div  class="drawer drawer-left drawer-primary d-print-none not-initialized" dat
+a-region="fixed-drawer" id="theme_boost-drawers-primary" data-preference="" data
+-state="show-drawer-primary" data-forceopen="0" data-close-on-resize="1">
+    <div class="drawerheader">
+        <div class="drawerheading">
+                    <a
+            href="http://localhost:8080/my/"
+            title="LMS"
+            data-region="site-home-link"
+            class="aabtn text-reset d-flex align-items-center py-1 h-100"
+        >
+                <span class="sitename" title="LMS">LMS</span>
+        </a>
+
+        </div>
+        <div class="draweractions">
+            <div class="drawerheadercontent">
+
+            </div>
+            <button
+                class="btn btn-icon icon-size-3 drawertoggle"
+                data-toggler="drawers"
+                data-action="closedrawer"
+                data-target="theme_boost-drawers-primary"
+                data-bs-toggle="tooltip"
+                data-bs-placement="right"
+                title="Close drawer"
+            >
+                    <i class="icon fa fa-xmark fa-fw " aria-hidden="true" ></i>
+            </button>
+        </div>
+    </div>
+    <div class="drawercontent drag-container" data-usertour="scroller">
+                <div class="list-group">
+                <a href="http://localhost:8080/my/" class="list-group-item list-
+group-item-action  " >
+                    Dashboard
+                </a>
+                <a href="http://localhost:8080/admin/search.php" class="list-gro
+up-item list-group-item-action active " aria-current="true">
+                    Site administration
+                </a>
+        </div>
+
+    </div>
+</div>
+        <div  class="drawer drawer-right d-print-none not-initialized" data-regi
+on="fixed-drawer" id="theme_boost-drawers-blocks" data-preference="drawer-open-b
+lock" data-state="show-drawer-right" data-forceopen="" data-close-on-resize="1">
+    <div class="drawerheader">
+        <div class="drawerheading">
+
+        </div>
+        <div class="draweractions">
+            <div class="drawerheadercontent">
+
+            </div>
+            <button
+                class="btn btn-icon icon-size-3 drawertoggle"
+                data-toggler="drawers"
+                data-action="closedrawer"
+                data-target="theme_boost-drawers-blocks"
+                data-bs-toggle="tooltip"
+                data-bs-placement="left"
+                title="Close block drawer"
+            >
+                <span class="dir-rtl-hide"><img class="icon " alt="" aria-hidden
+="true" src="http://localhost:8080/theme/image.php/boost/core/1780134062/e/sideb
+ar_right" /></span>
+                <span class="dir-ltr-hide"><img class="icon " alt="" aria-hidden
+="true" src="http://localhost:8080/theme/image.php/boost/core/1780134062/e/sideb
+ar_left" /></span>
+            </button>
+        </div>
+    </div>
+    <div class="drawercontent drag-container" data-usertour="scroller">
+                        <div class="d-print-none">
+                    <div class="d-grid" data-region="add-block-button">
+    <a href="http://localhost:8080/admin/index.php?bui_addblock&amp;sesskey=HEWG
+qNpezz" id="addblock-6a1b4d7ce18576a1b4d7cdd4482" class="btn btn-add-content mb-
+3" data-key="addblock"
+            data-url="?bui_addblock&amp;sesskey=HEWGqNpezz" data-blockregion="">
+        <i class="fa fa-plus py-2 me-2" aria-hidden="true"></i>Add a block
+    </a>
+</div>
+                    <aside id="block-region-side-pre" class="block-region" data-
+blockregion="side-pre" data-droptarget="1" aria-labelledby="side-pre-block-regio
+n-heading"><h2 class="visually-hidden" id="side-pre-block-region-heading">Blocks
+</h2><a href="#sb-1" class="visually-hidden-focusable">Skip Admin bookmarks</a>
+
+<section id="inst1"
+     class=" block_admin_bookmarks block block_with_controls card mb-3"
+     role="navigation"
+     data-block="admin_bookmarks"
+     data-instance-id="1"
+          aria-labelledby="instance-1-header"
+     >
+
+    <div class="card-body p-3">
+
+            <h3 id="instance-1-header" class="h5 card-title d-inline">Admin book
+marks</h3>
+
+            <div class="block-controls float-end header">
+                <div class="action-menu moodle-actionmenu block-control-actions
+commands" id="action-menu-0" data-enhance="moodle-core-actionmenu" data-owner="#
+inst1" role="menubar">
+
+        <div class="menubar d-flex " id="action-menu-0-menubar">
+
+
+
+                <div class="action-menu-item">
+    <a href="http://localhost:8080/admin/index.php?sesskey=HEWGqNpezz&amp;bui_mo
+veid=1" class="aabtn editing_move menu-action" role="menuitem" tabindex="-1" tit
+le="Move Admin bookmarks block" >
+            <i class="icon fa fa-arrows-up-down fa-fw "  title="Move Admin bookm
+arks block" role="img" aria-label="Move Admin bookmarks block"></i>
+    </a>
+
+
+
+
+
+                </div>
+
+                <div class="action-menu-trigger">
+                    <div class="dropdown">
+                        <a
+                            href="#"
+                            tabindex="0"
+                            class=" dropdown-toggle icon-no-margin"
+                            id="action-menu-toggle-0"
+                            aria-label="Actions menu"
+                            data-bs-toggle="dropdown"
+                            role="menuitem"
+                            aria-haspopup="true"
+                            aria-expanded="false"
+                            aria-controls="action-menu-0-menu"
+                        >
+
+
+<i class="icon fa fa-ellipsis-vertical fa-fw " aria-hidden="tru
+<i class="icon fa fa-ellipsis-vertical fa-fw " aria-hidden="true" ></i>
+
+                        </a>
+                            <div class="dropdown-menu menu dropdown-menu-end" id
+="action-menu-0-menu" data-rel="menu-content" aria-labelledby="action-menu-toggl
+e-0" role="menu">
+                                                                <a href="http://
+localhost:8080/admin/index.php?bui_editid=1&amp;cache=1" class="dropdown-item ed
+iting_edit menu-action" data-action="editblock" data-blockid="1" data-blockform=
+"block_edit_form" data-header="Configure Admin bookmarks block" role="menuitem"
+tabindex="-1" >
+                                <i class="icon fa fa-gear fa-fw "  title="Config
+ure Admin bookmarks block" role="img" aria-label="Configure Admin bookmarks bloc
+k"></i>
+                                <span class="menu-action-text">Configure Admin b
+ookmarks block</span>
+                        </a>
+                                                                <a href="http://
+localhost:8080/admin/index.php?sesskey=HEWGqNpezz&amp;bui_hideid=1" class="dropd
+own-item editing_hide menu-action" role="menuitem" tabindex="-1" >
+                                <i class="icon fa-regular fa-eye fa-fw "  title=
+"Hide Admin bookmarks block" role="img" aria-label="Hide Admin bookmarks block">
+</i>
+                                <span class="menu-action-text">Hide Admin bookma
+rks block</span>
+                        </a>
+                                                                <a href="http://
+localhost:8080/admin/roles/permissions.php?contextid=6&amp;returnurl=%2Fadmin%2F
+index.php" class="dropdown-item editing_permissions menu-action" role="menuitem"
+ tabindex="-1" >
+                                <i class="icon fa fa-user-lock fa-fw "  title="P
+ermissions" role="img" aria-label="Permissions"></i>
+                                <span class="menu-action-text">Permissions</span
+>
+                        </a>
+                                                                <a href="http://
+localhost:8080/admin/roles/check.php?contextid=6&amp;returnurl=%2Fadmin%2Findex.
+php" class="dropdown-item editing_checkroles menu-action" role="menuitem" tabind
+ex="-1" >
+                                <i class="icon fa fa-user-lock fa-fw "  title="C
+heck permissions" role="img" aria-label="Check permissions"></i>
+                                <span class="menu-action-text">Check permissions
+</span>
+                        </a>
+                                                                <a href="http://
+localhost:8080/admin/index.php?bui_deleteid=1&amp;cache=1" class="dropdown-item
+editing_delete menu-action" data-modal="confirmation" data-modal-title-str="[&qu
+ot;deletecheck_modal&quot;,&quot;block&quot;]" data-modal-content-str="[&quot;de
+leteblockcheck&quot;,&quot;block&quot;,&quot;Admin bookmarks&quot;]" data-modal-
+yes-button-str="[&quot;delete&quot;,&quot;core&quot;]" data-modal-toast="true" d
+ata-modal-toast-confirmation-str="[&quot;deleteblockinprogress&quot;,&quot;block
+&quot;,&quot;Admin bookmarks&quot;]" data-modal-destination="http://localhost:80
+80/admin/index.php?sesskey=HEWGqNpezz&amp;bui_deleteid=1&amp;bui_confirm=1" role
+="menuitem" tabindex="-1" >
+                                <i class="icon fa fa-trash-can fa-fw "  title="D
+elete Admin bookmarks block" role="img" aria-label="Delete Admin bookmarks block
+"></i>
+                                <span class="menu-action-text">Delete Admin book
+marks block</span>
+                        </a>
+                            </div>
+                    </div>
+                </div>
+
+        </div>
+
+</div>
+            </div>
+
+        <div class="card-text content mt-3">
+
+            <div class="footer"><a href="http://localhost:8080/blocks/admin_book
+marks/create.php?section=adminnotifications&amp;sesskey=HEWGqNpezz">Bookmark thi
+s page</a></div>
+
+        </div>
+
+    </div>
+
+</section>
+
+  <span id="sb-1"></span></aside>
+                </div>
+
+    </div>
+</div>
+    <div id="page" data-region="mainpage" data-usertour="scroller" class="drawer
+s   drag-container
+s   drag-container">
+        <div id="topofscroll" class="main-inner">
+            <div class="drawer-toggles d-flex">
+                    <div class="drawer-toggler drawer-right-toggle ms-auto d-pri
+nt-none">
+                        <button
+                            class="btn btn-icon icon-size-3"
+                            data-toggler="drawers"
+                            data-action="toggle"
+                            data-target="theme_boost-drawers-blocks"
+                            data-bs-toggle="tooltip"
+                            data-bs-placement="right"
+                            title="Open block drawer"
+                        >
+                            <span class="visually-hidden">Open block drawer</spa
+n>
+                            <span class="dir-rtl-hide"><img class="icon " alt=""
+ aria-hidden="true" src="http://localhost:8080/theme/image.php/boost/core/178013
+4062/e/sidebar_right" /></span>
+                            <span class="dir-ltr-hide"><img class="icon " alt=""
+ aria-hidden="true" src="http://localhost:8080/theme/image.php/boost/core/178013
+4062/e/sidebar_left" /></span>
+                        </button>
+                    </div>
+            </div>
+            <header id="page-header" class="header-maxwidth d-print-none" data-f
+or="page-heading">
+    <div class="w-100">
+        <div class="d-flex flex-wrap">
+            <div id="page-navbar">
+
+            </div>
+            <div class="ms-auto d-flex">
+
+            </div>
+            <div id="course-header">
+
+            </div>
+        </div>
+        <div class="d-flex align-items-center">
+            <div class="me-auto d-flex flex-column">
+                <div>
+                    <div class="page-context-header d-flex flex-wrap align-items
+-center mb-2">
+    <div class="page-header-headings">
+        <h1 class="h2 mb-0">Lms</h1>
+    </div>
+</div>
+                </div>
+                <div>
+                </div>
+            </div>
+            <div class="header-actions-container ms-auto" data-region="header-ac
+tions-container">
+                <div class="header-action ms-2"><div class="simplesearchform d-f
+lex justify-content-end">
+  <form autocomplete="off" action="http://localhost:8080/admin/search.php" metho
+d="get" accept-charset="utf-8" class="mform d-flex flex-wrap align-items-center
+simplesearchform">
+    <div class="input-group">
+      <input type="text"
+             id="searchinput-6a1b4d7cdd4476a1b4d7cdd4481"
+             class="form-control"
+             placeholder="Search"
+             aria-label="Search"
+             name="query"
+             data-region="input"
+             autocomplete="off"
+
+      >
+      <label for="searchinput-6a1b4d7cdd4476a1b4d7cdd4481">
+        <span class="visually-hidden">Search</span>
+      </label>
+      <button type="submit" class="btn btn-primary search-icon">
+        <i class="icon fa fa-magnifying-glass fa-fw " aria-hidden="true" ></i>
+        <span class="visually-hidden">Search</span>
+      </button>
+    </div>
+  </form>
+</div></div>
+            </div>
+        </div>
+        <div class="header-extras-container ms-auto" data-region="header-extras-
+container">
+        </div>
+    </div>
+</header>
+                <div class="secondary-navigation d-print-none">
+                    <nav class="moremenu navigation">
+                        <ul id="moremenu-6a1b4d7ce89ae-nav-tabs" role="menubar"
+class="nav more-nav nav-tabs">
+                                        <li data-key="siteadminnode" class="nav-
+item" role="none" data-forceintomoremenu="false">
+                                                    <a role="menuitem" class="na
+v-link active active_tree_node "
+                                                        href="http://localhost:8
+080/admin/search.php#linkroot"
+
+                                                        aria-current="true"
+                                                        data-disablea
+                                                        data-disableactive="true
+"
+
+                                                    >
+                                                        General
+                                                    </a>
+                                        </li>
+                                        <li data-key="users" class="nav-item" ro
+le="none" data-forceintomoremenu="false">
+                                                    <a role="menuitem" class="na
+v-link  "
+                                                        href="http://localhost:8
+080/admin/search.php#linkusers"
+
+
+                                                        data-disableactive="true
+"
+                                                        tabindex="-1"
+                                                    >
+                                                        Users
+                                                    </a>
+                                        </li>
+                                        <li data-key="courses" class="nav-item"
+role="none" data-forceintomoremenu="false">
+                                                    <a role="menuitem" class="na
+v-link  "
+                                                        href="http://localhost:8
+080/admin/search.php#linkcourses"
+
+
+                                                        data-disableactive="true
+"
+                                                        tabindex="-1"
+                                                    >
+                                                        Courses
+                                                    </a>
+                                        </li>
+                                        <li data-key="grades" class="nav-item" r
+ole="none" data-forceintomoremenu="false">
+                                                    <a role="menuitem" class="na
+v-link  "
+                                                        href="http://localhost:8
+080/admin/search.php#linkgrades"
+
+
+                                                        data-disableactive="true
+"
+                                                        tabindex="-1"
+                                                    >
+                                                        Grades
+                                                    </a>
+                                        </li>
+                                        <li data-key="modules" class="nav-item"
+role="none" data-forceintomoremenu="false">
+                                                    <a role="menuitem" class="na
+v-link  "
+                                                        href="http://localhost:8
+080/admin/search.php#linkmodules"
+
+
+                                                        data-disableactive="true
+"
+                                                        tabindex="-1"
+                                                    >
+                                                        Plugins
+                                                    </a>
+                                        </li>
+                                        <li data-key="appearance" class="nav-ite
+m" role="none" data-forceintomoremenu="false">
+                                                    <a role="menuitem" class="na
+v-link  "
+                                                        href="http://localhost:8
+080/admin/search.php#linkappearance"
+
+
+
+                                                        data-disableactive="true
+"
+                                                        tabindex="-1"
+                                                    >
+                                                        Appearance
+                                                    </a>
+                                        </li>
+                                        <li data-key="server" class="nav-item" r
+ole="none" data-forceintomoremenu="false">
+                                                    <a role="menuitem" class="na
+v-link  "
+                                                        href="http://localhost:8
+080/admin/search.php#linkserver"
+
+
+                                                        data-disableactive="true
+"
+                                                        tabindex="-1"
+                                                    >
+                                                        Server
+                                                    </a>
+                                        </li>
+                                        <li data-key="reports" class="nav-item"
+role="none" data-forceintomoremenu="false">
+                                                    <a role="menuitem" class="na
+v-link  "
+                                                        href="http://localhost:8
+080/admin/search.php#linkreports"
+
+
+                                                        data-disableactive="true
+"
+                                                        tabindex="-1"
+                                                    >
+                                                        Reports
+                                                    </a>
+                                        </li>
+                                        <li data-key="development" class="nav-it
+em" role="none" data-forceintomoremenu="false">
+                                                    <a role="menuitem" class="na
+v-link  "
+                                                        href="http://localhost:8
+080/admin/search.php#linkdevelopment"
+
+
+                                                        data-disableactive="true
+"
+                                                        tabindex="-1"
+                                                    >
+                                                        Development
+                                                    </a>
+                                        </li>
+                            <li role="none" class="nav-item dropdown dropdownmor
+emenu d-none" data-region="morebutton">
+                                <a class="dropdown-toggle nav-link " href="#" id
+="moremenu-dropdown-6a1b4d7ce89ae" role="menuitem" data-bs-toggle="dropdown" ari
+a-haspopup="true" aria-expanded="false" tabindex="-1">
+                                    More
+                                </a>
+                                <ul class="dropdown-menu dropdown-menu-start" da
+ta-region="moredropdown" aria-labelledby="moremenu-dropdown-6a1b4d7ce89ae" role=
+"menu">
+                                </ul>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            <div id="page-content" class="pb-3 d-print-block">
+                <div id="region-main-box">
+                    <div id="region-main">
+
+                        <span class="notifications" id="user-notifications"></sp
+an>
+                        <div role="main"><span id="maincontent"></span><h2>Notif
+ications</h2><div class="box py-3 generalbox alert alert-warning"><div class="ch
+eckforupdates mt-1"><div class="singlebutton">
+    <form method="post" action="http://localhost:8080/admin/index.php" >
+
+            <input type="hidden" name="fetchupdates" value="1">
+            <input type="hidden" name="sesskey" value="HEWGqNpezz">
+            <input type="hidden" name="cache" value="0">
+        <button type="submit" class="btn btn-secondary"
+            id="single_button6a1b4d7cdd44814"
+
+
+            >Check for available updates</button>
+    </form>
+</div></div></div><div class="box py-3 generalbox alert alert-warning">The <code
+>admin/cli/cron.php</code> script has never been run and should run every 1 min.
+&nbsp;<a class="btn btn-link p-0 me-2 icon-no-margin" role="button"
+    data-bs-container="body" data-bs-toggle="popover"
+    data-bs-placement="right" data-bs-content="&lt;div class=&quot;no-overflow&q
+uot;&gt;&lt;p&gt;The cron.php script runs a number of tasks at different schedul
+ed intervals, such as sending forum post notification emails. The script should
+be run regularly - ideally every minute.&lt;/p&gt;
+&lt;/div&gt; &lt;div class=&quot;helpdoclink&quot;&gt;&lt;a href=&quot;https://d
+ocs.moodle.org/502/en/admin/cron&quot; target=&quot;_blank&quot;&gt;&lt;i class=
+&quot;icon fa fa-book fa-fw &quot; aria-hidden=&quot;true&quot; &gt;&lt;/i&gt;Mo
+re help&lt;i class=&quot;icon fa fa-arrow-up-right-from-square fa-fw ms-1&quot;
+ title=&quot;Opens in new window&quot; role=&quot;img&quot; aria-label=&quot;Ope
+ns in new window&quot;&gt;&lt;/i&gt;&lt;/a&gt;&lt;/div&gt;"
+    data-bs-html="true" tabindex="0" data-bs-trigger="focus" aria-label="Help">
+  <i class="icon fa fa-circle-question text-info fa-fw "  title="Help with Cron"
+ role="img" aria-label="Help with Cron"></i>
+</a></div><div class="box py-3 generalbox alert alert-warning">The Moodle app is
+ not enabled.&nbsp;<div class="singlebutton">
+    <form method="get" action="http://localhost:8080/admin/search.php" >
+            <input type="hidden" name="query" value="enablemobilewebservice">
+        <button type="submit" class="btn btn-secondary"
+            id="single_button6a1b4d7cdd44815"
+
+
+            >Enable web services for mobile devices</button>
+    </form>
+</div></div><div class="box py-3 generalbox alert alert-info">Browse and downloa
+d plugins on <a href="https://marketplace.moodle.com/?site=eyJmdWxsbmFtZSI6Ikxtc
+yIsInVybCI6Imh0dHA6XC9cL2xvY2FsaG9zdDo4MDgwIiwibWFqb3J2ZXJzaW9uIjoiNS4yIn0%3D" t
+arget="_blank" rel="noopener noreferrer">Moodle Marketplace <i class="fa fa-exte
+rnal-link" role="img" aria-label="Opens in new window" title="Opens in new windo
+w"></i></a>.</div><div class="box py-3 generalbox alert alert-info"><p>Moodle in
+cludes a feature which gives users the option to provide feedback about Moodle s
+oftware via an external survey site hosted by Moodle HQ. No user-identifying inf
+ormation is forwarded to the survey site.</p>
+<p>Moodle HQ strives to be open and transparent about its data collection practi
+ces. Thus, we want to make sure that you are aware and in control of this functi
+onality.</p>
+<p>Feedback from users helps Moodle HQ in improving the Moodle software. To enab
+le this feature, please go to <a href="http://localhost:8080/admin/settings.php?
+section=userfeedback">Feedback settings</a>.</p></div><div class="alert alert-se
+condary alert-block fade in">
+    <iframe id="services-support-content" title="Support and services" class="w-
+100 border-0"></iframe>
+</div><div class="alert alert-secondary alert-block fade in">
+    <iframe id="campaign-content" title="Campaign" class="w-100 border-0"></ifra
+me>
+</div><div class="box py-3 copyright"><a href="http://moodle.org/">Moodle</a> <a
+ href="https://moodledev.io/general/releases" title="2026042000.05">5.2+ (Build:
+ 20260525)</a><br />Copyright &copy; 1999 onwards, Martin Dougiamas<br />and <a
+href="http://moodle.org/dev">many other contributors</a>.<br /><a href="https://
+moodledev.io/general/license">GNU Public License</a></div></div>
+
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer id="page-footer" class="footer-popover bg-white">
+            <div data-region="footer-container-popover">
+                <button class="btn btn-icon rounded-circle bg-secondary btn-foot
+er-popover" data-action="footer-popover" aria-label="Show footer">
+                    <i class="icon fa fa-question fa-fw " aria-hidden="true" ></
+i>
+                </button>
+            </div>
+            <div class="footer-content-popover container" data-region="footer-co
+ntent-popover">
+                    <div class="footer-section p-3 border-bottom">
+                            <div class="footer-support-link"><a href="https://do
+cs.moodle.org/502/en/admin/index"><i class="icon fa fa-book fa-fw " aria-hidden=
+"true" ></i>Documentation for this page</a></div>
+
+                            <div class="footer-support-link"><a target="_blank"
+href="https://moodle.com/help/?utm_source=CTA-banner&amp;utm_medium=platform&amp
+;utm_campaign=name~Moodle4+cat~lms+mp~no"><i class="icon fa fa-life-ring fa-fw f
+a fa-life-ring" aria-hidden="true" ></i>Services and support<i class="icon fa fa
+-arrow-up-right-from-square fa-fw ms-1"  title="Opens in new window" role="img"
+aria-label="Opens in new window"></i></a></div>
+
+                            <div class="footer-support-link"><a href="http://loc
+alhost:8080/user/contactsitesupport.php"><i class="icon fa-regular fa-envelope f
+a-fw " aria-hidden="true" ></i>Contact site support</a></div>
+                    </div>
+                <div class="footer-section p-3 border-bottom">
+                    <div class="logininfo">
+                        <div class="logininfo">You are logged in as <a href="htt
+p://localhost:8080/user/profile.php?id=2">Admin User</a> (<a href="http://localh
+ost:8080/login/logout.php?sesskey=HEWGqNpezz">Log out</a>)</div>
+                    </div>
+                    <div class="tool_usertours-resettourcontainer">
+                    </div>
+                    <div class="tool_dataprivacy"><a href="http://localhost:8080
+/admin/tool/dataprivacy/summary.php">Data retention summary</a></div>
+                    <script>
+//<![CDATA[
+var require = {
+    baseUrl : 'http://localhost:8080/lib/requirejs.php/1780134062/',
+    // We only support AMD modules with an explicit define() statement.
+    enforceDefine: true,
+    skipDataMain: true,
+    waitSeconds : 0,
+
+    paths: {
+        jquery: 'http://localhost:8080/lib/javascript.php/1780134062/lib/jquery/
+jquery-3.7.1.min',
+        jqueryui: 'http://localhost:8080/lib/javascript.php/1780134062/lib/jquer
+y/ui-1.14.1/jquery-ui.min',
+        jqueryprivate: 'http://localhost:8080/lib/javascript.php/1780134062/lib/
+requirejs/jquery-private'
+    },
+
+    // Custom jquery config map.
+    map: {
+      // '*' means all modules will get 'jqueryprivate'
+      // for their 'jquery' dependency.
+      '*': { jquery: 'jqueryprivate' },
+
+      // 'jquery-private' wants the real jQuery module
+      // though. If this line was not here, there would
+      // be an unresolvable cyclic dependency.
+      jqueryprivate: { jquery: 'jquery' }
+    }
+};
+
+//]]>
+</script>
+<script src="http://localhost:8080/lib/javascript.php/1780134062/lib/requirejs/r
+equire.min.js"></script>
+<script>
+//<![CDATA[
+M.util.js_pending("core/first");
+require(['core/first'], function() {
+require(['core/prefetch'])
+;
+M.util.js_pending('filter_mathjaxloader/loader'); require(['filter_mathjaxloader
+/loader'], function(amd) {amd.configure({"mathjaxurl":"https:\/\/cdn.jsdelivr.ne
+t\/npm\/mathjax@4.0.0\/tex-mml-chtml.js","mathjaxconfig":"","lang":"en"}); M.uti
+l.js_complete('filter_mathjaxloader/loader');});;
+require(["media_videojs/loader"], function(loader) {
+    loader.setUp('en');
+});;
+
+    // Initialise the JS for the modal window which displays the blocks availabl
+e to add.
+    require(['core_block/add_modal'], function(addBlockModal) {
+        addBlockModal.init(null, 'fed3a6e7b84779d0c19ec059b7e9f5e6');
+    });
+;
+M.util.js_pending('core_block/edit'); require(['core_block/edit'], function(amd)
+ {amd.init("fed3a6e7b84779d0c19ec059b7e9f5e6"); M.util.js_complete('core_block/e
+dit');});;
+
+    require(['core/moremenu'], function(moremenu) {
+        moremenu(document.querySelector('#moremenu-6a1b4d7ce9c22-navbar-nav'));
+    });
+;
+
+require(['core/edit_switch'], function(editSwitch) {
+    editSwitch.init('6a1b4d7d13c4d6a1b4d7cdd44810-editingswitch');
+});
+;
+
+require(['jquery', 'message_popup/notification_popover_controller'], function($,
+ Controller) {
+    var container = $('#nav-notification-popover-container');
+    var controller = new Controller(container);
+    controller.registerEventListeners();
+    controller.registerListNavigationEventListeners();
+});
+;
+
+require(
+[
+    'jquery',
+    'core_message/message_popover'
+],
+function(
+    $,
+    Popover
+) {
+    var toggle = $('#message-drawer-toggle-6a1b4d7d1a0a16a1b4d7cdd44812');
+    Popover.init(toggle);
+});
+;
+
+    require(['core/usermenu'], function(UserMenu) {
+        UserMenu.init();
+    });
+;
+
+M.util.js_pending('theme_boost/drawers:load');
+require(['theme_boost/drawers'], function() {
+    M.util.js_complete('theme_boost/drawers:load');
+});
+;
+
+M.util.js_pending('theme_boost/drawers:load');
+require(['theme_boost/drawers'], function() {
+    M.util.js_complete('theme_boost/drawers:load');
+});
+;
+
+    require(['core/moremenu'], function(moremenu) {
+        moremenu(document.querySelector('#moremenu-6a1b4d7ce89ae-nav-tabs'));
+    });
+;
+
+require([
+    'theme_boost/footer-popover',
+    'core/copy_to_clipboard',
+], function(FooterPopover) {
+    FooterPopover.init();
+});
+;
+
+require(['jquery', 'core_message/message_drawer'], function($, MessageDrawer) {
+    var root = $('#message-drawer-6a1b4d7d266636a1b4d7cdd44813');
+    MessageDrawer.init(root, '6a1b4d7d266636a1b4d7cdd44813', false);
+});
+;
+
+M.util.js_pending('theme_boost/loader');
+require(['theme_boost/loader', 'theme_boost/drawer'], function(Loader, Drawer) {
+    Drawer.init();
+    M.util.js_complete('theme_boost/loader');
+});
+;
+
+(function() {
+    var iframe = document.getElementById('services-support-content');
+    iframe.src = 'https://campaign.moodle.org/current/lms/en/servicesandsupport/
+';
+    window.addEventListener('message', function (event) {
+        if (event.source === iframe.contentWindow) {
+            iframe.style.height = event.data + 'px';
+        }
+    });
+})();
+;
+
+(function() {
+    var iframe = document.getElementById('campaign-content');
+    iframe.src = 'https://campaign.moodle.org/current/lms/en/install/';
+    window.addEventListener('message', function (event) {
+        if (event.source === iframe.contentWindow) {
+            iframe.style.height = event.data + 'px';
+        }
+    });
+})();
+;
+M.util.js_pending('core/notification'); require(['core/notification'], function(
+amd) {amd.init(1, []); M.util.js_complete('core/notification');});;
+M.util.js_pending('core/log'); require(['core/log'], function(amd) {amd.setConfi
+g({"level":"warn"}); M.util.js_complete('core/log');});;
+M.util.js_pending('core/page_global'); require(['core/page_global'], function(am
+d) {amd.init(); M.util.js_complete('core/page_global');});;
+M.util.js_pending('core/utility'); require(['core/utility'], function(amd) {M.ut
+il.js_complete('core/utility');});;
+M.util.js_pending('core/storage_validation'); require(['core/storage_validation'
+], function(amd) {amd.init(1780156205); M.util.js_complete('core/storage_validat
+ion');});
+    M.util.js_complete("core/first");
+});
+//]]>
+</script>
+<script>
+//<![CDATA[
+M.str = {"moodle":{"lastmodified":"Last modified","name":"Name","error":"Error",
+"info":"Information","yes":"Yes","no":"No","cancel":"Cancel","movecontent":"Move
+ {$a}","tocontent":"To item \"{$a}\"","emptydragdropregion":"empty region","conf
+irm":"Confirm","areyousure":"Are you sure?","closebuttontitle":"Close","unknowne
+rror":"Unknown error","file":"File","url":"URL","collapseall":"Collapse all","ex
+pandall":"Expand all"},"repository":{"type":"Type","size":"Size","invalidjson":"
+Invalid JSON string","nofilesattached":"No files attached","filepicker":"File pi
+cker","logout":"Logout","nofilesavailable":"No files availabl
+cker","logout":"Logout","nofilesavailable":"No files available","norepositoriesa
+vailable":"Sorry, none of your current repositories can return files in the requ
+ired format.","fileexistsdialogheader":"File exists","fileexistsdialog_editor":"
+A file with that name has already been attached to the text you are editing.","f
+ileexistsdialog_filemanager":"A file with that name has already been attached","
+renameto":"Rename to \"{$a}\"","referencesexist":"There are {$a} links to this f
+ile","select":"Select","invalidfiletypetitle":"File type not accepted"},"admin":
+{"confirmdeletecomments":"Are you sure you want to delete the selected comment(s
+)?","confirmation":"Confirmation"},"mod_lti":{"typename":"Tool name","baseurl":"
+Base URL\/tool registration name","action":"Action","createdon":"Created on"},"d
+ebug":{"debuginfo":"Debug info","line":"Line","stacktrace":"Stack trace"},"langc
+onfig":{"labelsep":": "}};
+//]]>
+</script>
+<script>
+//<![CDATA[
+(function() {M.util.help_popups.setup(Y);
+Y.on('domready', function() { Y.use("moodle-core-blocks",function() {M.core_bloc
+ks.init_dragdrop({"regions":["side-pre"],"pagehash":"fed3a6e7b84779d0c19ec059b7e
+9f5e6"});
+}); });
+ M.util.js_pending('random6a1b4d7cdd44816'); Y.on('domready', function() { M.uti
+l.js_complete("init");  M.util.js_complete('random6a1b4d7cdd44816'); });
+})();
+//]]>
+</script>
+
+                </div>
+                <div class="footer-section p-3">
+                    <div>Powered by <a href="https://moodle.com">Moodle</a></div
+>
+                        <div>
+                            Version 5.2+ (Build: 20260525)
+                        </div>
+                </div>
+            </div>
+
+            <div class="footer-content-debugging footer-dark bg-dark text-light"
+>
+                <div class="container-fluid footer-dark-inner">
+
+                </div>
+            </div>
+        </footer>
+    </div>
+    <div
+    id="drawer-6a1b4d7d266636a1b4d7cdd44813"
+    class=" drawer bg-white hidden"
+    aria-hidden="true"
+    data-region="right-hand-drawer"
+    role="dialog"
+    tabindex="-1"
+            aria-modal="true"
+        aria-labelledby="message-drawer-header-6a1b4d7d266636a1b4d7cdd44813"
+
+>
+            <div id="message-drawer-6a1b4d7d266636a1b4d7cdd44813" class="message
+-app" data-region="message-drawer" role="region" tabindex="0">
+            <h2 class="visually-hidden" id="message-drawer-header-6a1b4d7d266636
+a1b4d7cdd44813">Messaging</h2>
+            <div class="closewidget text-end pe-2">
+                <a class="text-dark btn-link" data-action="closedrawer" href="#"
+                   title="Close" aria-label="Close"
+                >
+                    <i class="icon fa fa-xmark fa-fw " aria-hidden="true" ></i>
+                </a>
+            </div>
+            <div class="header-container position-relative" data-region="header-
+container">
+                <div class="hidden border-bottom p-1 px-sm-2" aria-hidden="true"
+ data-region="view-contacts">
+                    <div class="d-flex align-items-center">
+                        <div class="align-self-stretch">
+                            <a class="h-100 d-flex align-items-center me-2" href
+="#" data-route-back role="button">
+                                <div class="icon-back-in-drawer">
+                                    <span class="dir-rtl-hide"><i class="icon fa
+ fa-chevron-left fa-fw " aria-hidden="true" ></i></span>
+                                    <span class="dir-ltr-hide"><i class="icon fa
+ fa-chevron-right fa-fw " aria-hidden="true" ></i></span>
+                                </div>
+                                <div class="icon-back-in-app">
+                                    <span class="dir-rtl-hide"><i class="icon fa
+ fa-xmark fa-fw " aria-hidden="true" ></i></span>
+                                </div>                            </a>
+                        </div>
+                        <div>
+                            Contacts
+                        </div>
+                        <div class="ms-auto">
+                            <a href="#" data-route="view-sear
+                            <a href="#" data-route="view-search" role="button" a
+ria-label="Search">
+                                <i class="icon fa fa-magnifying-glass fa-fw " ar
+ia-hidden="true" ></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="hidden bg-white position-relative border-bottom p-1 p
+x-sm-2"
+                    aria-hidden="true"
+                    data-region="view-conversation"
+                >
+                    <div class="hidden" data-region="header-content"></div>
+                    <div class="hidden" data-region="header-edit-mode">
+
+                        <div class="d-flex p-2 align-items-center">
+                            Messages selected:
+                            <span class="ms-1" data-region="message-selected-cou
+rt">1</span>
+                            <button type="button" class="ms-auto btn-close" aria
+-label="Cancel message selection"
+                                data-action="cancel-edit-mode">
+                            </button>
+                        </div>
+                    </div>
+                    <div data-region="header-placeholder">
+                        <div class="d-flex">
+                            <div
+                                class="ms-2 rounded-circle bg-pulse-grey align-s
+elf-center"
+                                style="height: 38px; width: 38px"
+                            >
+                            </div>
+                            <div class="ms-2 " style="flex: 1">
+                                <div
+                                    class="mt-1 bg-pulse-grey w-75"
+                                    style="height: 16px;"
+                                >
+                                </div>
+                            </div>
+                            <div
+                                class="ms-2 bg-pulse-grey align-self-center"
+                                style="height: 16px; width: 20px"
+                            >
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="hidden position-absolute z-index-1"
+                        data-region="confirm-dialogue-container"
+                        style="top: 0; bottom: -1px; right: 0; left: 0; backgrou
+nd: rgba(0,0,0,0.3);"
+                    ></div>
+                </div>                <div class="border-bottom p-1 px-sm-2" ari
+a-hidden="false"  data-region="view-overview">
+                    <div class="d-flex align-items-center">
+                        <div class="input-group simplesearchform" role="group" a
+ria-labelledby="messageoverviewgrouplabel">
+                            <span class="visually-hidden" id="messageoverviewgro
+uplabel">Search people and messages</span>
+                            <input
+                                type="text"
+                                class="form-control"
+                                placeholder="Search"
+                                aria-label="Search"
+                                data-region="view-overview-search-input"
+                            >
+                            <span class="icon-no-margin btn btn-submit">
+                                <i class="icon fa fa-magnifying-glass fa-fw " ar
+ia-hidden="true" ></i>
+                            </span>
+                        </div>
+                        <div class="ms-2">
+                            <a
+                                href="#"
+                                data-route="view-settings"
+                                data-route-param="2"
+                                aria-label="Settings"
+                                role="button"
+                            >
+                                <i class="icon fa fa-gear fa-fw " aria-hidden="t
+rue" ></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="text-e
+                    <div class="text-end mt-sm-3">
+                        <a href="#" data-route="view-contacts" role="button">
+                            <i class="icon fa fa-user fa-fw " aria-hidden="true"
+ ></i>
+                            Contacts
+                            <span
+                                class="badge bg-primary text-white ms-2 hidden"
+                                data-region="contact-request-count"
+                            >
+                                <span aria-hidden="true">0</span>
+                                <span class="visually-hidden">There are 0 pendin
+g contact requests</span>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hidden border-bottom p-1 px-sm-2 view-search"  aria-
+hidden="true" data-region="view-search">
+                    <div class="d-flex align-items-center">
+                        <a
+                            class="me-2 align-self-stretch d-flex align-items-ce
+nter"
+                            href="#"
+                            data-route-back
+                            data-action="cancel-search"
+                            role="button"
+                        >
+                            <div class="icon-back-in-drawer">
+                                <span class="dir-rtl-hide"><i class="icon fa fa-
+chevron-left fa-fw " aria-hidden="true" ></i></span>
+                                <span class="dir-ltr-hide"><i class="icon fa fa-
+chevron-right fa-fw " aria-hidden="true" ></i></span>
+                            </div>
+                            <div class="icon-back-in-app">
+                                <span class="dir-rtl-hide"><i class="icon fa fa-
+xmark fa-fw " aria-hidden="true" ></i></span>
+                            </div>                        </a>
+                        <div class="input-group simplesearchform" role="group" a
+ria-labelledby="messagesearchgrouplabel">
+                            <span class="visually-hidden" id="messagesearchgroup
+label">Search people and messages</span>
+                            <input
+                                type="text"
+                                class="form-control"
+                                placeholder="Search"
+                                aria-label="Search"
+                                data-region="search-input"
+                            >
+                            <button
+                                class="btn btn-submit icon-no-margin"
+                                type="button"
+                                data-action="search"
+                                aria-label="Perform search"
+                                title="Perform search"
+                            >
+                                <span data-region="search-icon-container">
+                                    <i class="icon fa fa-magnifying-glass fa-fw
+" aria-hidden="true" ></i>
+                                </span>
+                                <span class="hidden" data-region="loading-icon-c
+ontainer">
+                                    <span class="loading-icon icon-no-margin ">
+                                        <i class="icon fa fa-spinner fa-spin fa-
+fw "  title="Loading" role="img" aria-label="Loading"></i>
+                                    </span>
+                                </span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hidden border-bottom p-1 px-sm-2 pb-sm-3" aria-hidde
+n="true" data-region="view-settings">
+                    <div class="d-flex align-items-center">
+                        <div class="align-self-stretch" >
+                            <a class="h-100 d-flex me-2 align-items-center" href
+="#" data-route-back role="button">
+                                <div class="icon-back-in-drawer">
+                                    <span class="dir-rtl-hide"><i class="icon fa
+ fa-chevron-left fa
+ fa-chevron-left fa-fw " aria-hidden="true" ></i></span>
+                                    <span class="dir-ltr-hide"><i class="icon fa
+ fa-chevron-right fa-fw " aria-hidden="true" ></i></span>
+                                </div>
+                                <div class="icon-back-in-app">
+                                    <span class="dir-rtl-hide"><i class="icon fa
+ fa-xmark fa-fw " aria-hidden="true" ></i></span>
+                                </div>                            </a>
+                        </div>
+                        <div>
+                            Settings
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="body-container position-relative" data-region="body-cont
+ainer">
+
+                <div
+                    class="hidden"
+                    data-region="view-contact"
+                    aria-hidden="true"
+                >
+                    <div class="p-2 pt-3" data-region="content-container"></div>
+                </div>                <div class="hidden h-100" data-region="vie
+w-contacts" aria-hidden="true" data-user-id="2">
+                    <div class="d-flex flex-column h-100">
+                        <div class="p-3 border-bottom">
+                            <ul class="nav nav-pills nav-fill" role="tablist">
+                                <li class="nav-item">
+                                    <a
+                                        id="contacts-tab-6a1b4d7d266636a1b4d7cdd
+44813"
+                                        class="nav-link active"
+                                        href="#contacts-tab-panel-6a1b4d7d266636
+a1b4d7cdd44813"
+                                        data-bs-toggle="tab"
+                                        data-action="show-contacts-section"
+                                        role="tab"
+                                        aria-controls="contacts-tab-panel-6a1b4d
+7d266636a1b4d7cdd44813"
+                                        aria-selected="true"
+                                    >
+                                        Contacts
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a
+                                        id="requests-tab-6a1b4d7d266636a1b4d7cdd
+44813"
+                                        class="nav-link"
+                                        href="#requests-tab-panel-6a1b4d7d266636
+a1b4d7cdd44813"
+                                        data-bs-toggle="tab"
+                                        data-action="show-requests-section"
+                                        role="tab"
+                                        aria-controls="requests-tab-panel-6a1b4d
+7d266636a1b4d7cdd44813"
+                                        aria-selected="false"
+                                    >
+                                        Requests
+                                        <span class="badge bg-primary text-white
+ ms-2 hidden"
+                                            data-region="contact-request-count"
+                                        >
+                                            <span aria-hidden="true">0</span>
+                                            <span class="visually-hidden">There
+are 0 pending contact requests</span>
+                                        </span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="tab-content d-flex flex-column h-100">
+                                            <div
+                    class="tab-pane fade show active h-100 lazy-load-list"
+                    aria-live="polite"
+                    data-region="lazy-load-list"
+                    data-user-id="2"
+                                        id="contacts-tab-panel-6a1b4d7d266636a1b
+4d7cdd44813"
+                    data-se
+                    data-section="contacts"
+                    role="tabpanel"
+                    aria-labelledby="contacts-tab-6a1b4d7d266636a1b4d7cdd44813"
+
+                >
+
+                    <div class="hidden text-center p-2" data-region="empty-messa
+ge-container">
+                        No contacts
+                    </div>
+                    <div class="hidden list-group" data-region="content-containe
+r">
+
+                    </div>
+                    <div class="list-group" data-region="placeholder-container">
+
+                    </div>
+                    <div class="w-100 text-center p-3 hidden" data-region="loadi
+ng-icon-container" >
+                        <span class="loading-icon icon-no-margin ">
+                            <i class="icon fa fa-spinner fa-spin fa-fw "  title=
+"Loading" role="img" aria-label="Loading"></i>
+                        </span>
+                    </div>
+                </div>
+
+                                            <div
+                    class="tab-pane fade h-100 lazy-load-list"
+                    aria-live="polite"
+                    data-region="lazy-load-list"
+                    data-user-id="2"
+                                        id="requests-tab-panel-6a1b4d7d266636a1b
+4d7cdd44813"
+                    data-section="requests"
+                    role="tabpanel"
+                    aria-labelledby="requests-tab-6a1b4d7d266636a1b4d7cdd44813"
+
+                >
+
+                    <div class="hidden text-center p-2" data-region="empty-messa
+ge-container">
+                        No contact requests
+                    </div>
+                    <div class="hidden list-group" data-region="content-containe
+r">
+
+                    </div>
+                    <div class="list-group" data-region="placeholder-container">
+
+                    </div>
+                    <div class="w-100 text-center p-3 hidden" data-region="loadi
+ng-icon-container" >
+                        <span class="loading-icon icon-no-margin ">
+                            <i class="icon fa fa-spinner fa-spin fa-fw "  title=
+"Loading" role="img" aria-label="Loading"></i>
+                        </span>
+                    </div>
+                </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="view-conversation hidden h-100"
+                    aria-hidden="true"
+                    data-region="view-conversation"
+                    data-user-id="2"
+                    data-midnight="1780095600"
+                    data-message-poll-min="10"
+                    data-message-poll-max="120"
+                    data-message-poll-after-max="300"
+                    style="overflow-y: auto; overflow-x: hidden"
+                >
+                    <div class="position-relative h-100" data-region="content-co
+ntainer" style="overflow-y: auto; overflow-x: hidden">
+                        <div class="content-message-container hidden h-100 px-2
+pt-0" data-region="content-message-container" role="log" style="overflow-y: auto
+; overflow-x: hidden">
+                            <div class="py-3 border-bottom text-center hidden" d
+ata-region="contact-request-sent-message-container">
+                                <p class="m-0">Contact request sent</p>
+                                <p class="fst-italic fw-light" data-region="text
+"></p>
+                            </div>
+                            <div class="p-3 text-center hidden" data-region="sel
+f-conversation-message-container">
+                                <p class="m-0">Personal space</p>
+                                <p class="fst-italic fw-light" data-region="text
+">Save draft messages, links, notes etc. to access later.</p>
+                            </div>
+                            <div class="p-3 text-center hidden" data-region="una
+ble-to-send-con
+ble-to-send-container">
+                                <p class="m-0">Cannot send messages</p>
+                                <p class="fst-italic fw-light" data-region="text
+">You do not have permission to send messages in this conversation</p>
+                            </div>
+                            <div class="hidden text-center p-3" data-region="mor
+e-messages-loading-icon-container"><span class="loading-icon icon-no-margin ">
+    <i class="icon fa fa-spinner fa-spin fa-fw "  title="Loading" role="img" ari
+a-label="Loading"></i>
+</span>
+</div>
+                        </div>
+                        <div class="p-4 w-100 h-100 hidden position-absolute z-i
+ndex-1" data-region="confirm-dialogue-container" style="top: 0; background: rgba
+(0,0,0,0.3);">
+
+                            <div class="p-3 bg-white" data-region="confirm-dialo
+gue" role="alert">
+                                <p class="text-muted" data-region="dialogue-text
+"></p>
+                                <div class="mb-2 form-check hidden" data-region=
+"delete-messages-for-all-users-toggle-container">
+                                    <input type="checkbox" class="form-check-inp
+ut" id="delete-messages-for-all-users" data-region="delete-messages-for-all-user
+s-toggle">
+                                    <label class="form-check-label text-muted" f
+or="delete-messages-for-all-users">
+                                        Delete for me and for everyone else
+                                    </label>
+                                </div>
+                                <div class="d-grid gap-2">
+                                    <button type="button" class="btn btn-primary
+ hidden" data-action="confirm-block">
+                                        <span data-region="dialogue-button-text"
+>Block</span>
+                                        <span class="hidden" data-region="loadin
+g-icon-container"><span class="loading-icon icon-no-margin ">
+    <i class="icon fa fa-spinner fa-spin fa-fw "  title="Loading" role="img" ari
+a-label="Loading"></i>
+</span>
+</span>
+                                    </button>
+                                    <button type="button" class="btn btn-primary
+ hidden" data-action="confirm-unblock">
+                                        <span data-region="dialogue-button-text"
+>Unblock</span>
+                                        <span class="hidden" data-region="loadin
+g-icon-container"><span class="loading-icon icon-no-margin ">
+    <i class="icon fa fa-spinner fa-spin fa-fw "  title="Loading" role="img" ari
+a-label="Loading"></i>
+</span>
+</span>
+                                    </button>
+                                    <button type="button" class="btn btn-primary
+ hidden" data-action="confirm-remove-contact">
+                                        <span data-region="dialogue-button-text"
+>Remove</span>
+                                        <span class="hidden" data-region="loadin
+g-icon-container"><span class="loading-icon icon-no-margin ">
+    <i class="icon fa fa-spinner fa-spin fa-fw "  title="Loading" role="img" ari
+a-label="Loading"></i>
+</span>
+</span>
+                                    </button>
+                                    <button type="button" class="btn btn-primary
+ hidden" data-action="confirm-add-contact">
+                                        <span data-region="dialogue-button-text"
+>Add</span>
+                                        <span class="hidden" data-region="loadin
+g-icon-container"><span class="loading-icon icon-no-margin ">
+    <i class="icon fa fa-spinner fa-spin fa-fw "  title="Loading" role="img" ari
+a-label="Loading"></i>
+</span>
+</span>
+                                    </button>
+                                    <button type="button" class="btn btn-primary
+ hidden" data-action="confirm-delete-selected-messages">
+                                        <span data-region="dialogue-button-text"
+>Delete</span>
+                                        <span class="hidden" data-region="loadin
+g-icon-container"><span class="loading
+g-icon-container"><span class="loading-icon icon-no-margin ">
+    <i class="icon fa fa-spinner fa-spin fa-fw "  title="Loading" role="img" ari
+a-label="Loading"></i>
+</span>
+</span>
+                                    </button>
+                                    <button type="button" class="btn btn-primary
+ hidden" data-action="confirm-delete-conversation">
+                                        <span data-region="dialogue-button-text"
+>Delete</span>
+                                        <span class="hidden" data-region="loadin
+g-icon-container"><span class="loading-icon icon-no-margin ">
+    <i class="icon fa fa-spinner fa-spin fa-fw "  title="Loading" role="img" ari
+a-label="Loading"></i>
+</span>
+</span>
+                                    </button>
+                                    <button type="button" class="btn btn-primary
+ hidden" data-action="request-add-contact">
+                                        <span data-region="dialogue-button-text"
+>Send contact request</span>
+                                        <span class="hidden" data-region="loadin
+g-icon-container"><span class="loading-icon icon-no-margin ">
+    <i class="icon fa fa-spinner fa-spin fa-fw "  title="Loading" role="img" ari
+a-label="Loading"></i>
+</span>
+</span>
+                                    </button>
+                                    <button type="button" class="btn btn-primary
+ hidden" data-action="accept-contact-request">
+                                        <span data-region="dialogue-button-text"
+>Accept and add to contacts</span>
+                                        <span class="hidden" data-region="loadin
+g-icon-container"><span class="loading-icon icon-no-margin ">
+    <i class="icon fa fa-spinner fa-spin fa-fw "  title="Loading" role="img" ari
+a-label="Loading"></i>
+</span>
+</span>
+                                    </button>
+                                    <button type="button" class="btn btn-seconda
+ry hidden" data-action="decline-contact-request">
+                                        <span data-region="dialogue-button-text"
+>Decline</span>
+                                        <span class="hidden" data-region="loadin
+g-icon-container"><span class="loading-icon icon-no-margin ">
+    <i class="icon fa fa-spinner fa-spin fa-fw "  title="Loading" role="img" ari
+a-label="Loading"></i>
+</span>
+</span>
+                                    </button>
+                                    <button type="button" class="btn btn-primary
+" data-action="okay-confirm">OK</button>
+                                    <button type="button" class="btn btn-seconda
+ry" data-action="cancel-confirm">Cancel</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="px-2 pb-2 pt-0" data-region="content-placeho
+lder">
+                            <div class="h-100 d-flex flex-column">
+                                <div
+                                    class="px-2 pb-2 pt-0 bg-light h-100"
+                                    style="overflow-y: auto"
+                                >
+                                    <div class="mt-4">
+                                        <div class="mb-4">
+                                            <div class="mx-auto bg-white" style=
+"height: 25px; width: 100px"></div>
+                                        </div>
+                                        <div class="d-flex flex-column p-2 bg-wh
+ite rounded mb-2">
+                                            <div class="d-flex align-items-cente
+r mb-2">
+                                                <div class="me-2">
+                                                    <div class="rounded-circle b
+g-pulse-grey" style="height: 35px; width: 35px"></div>
+                                                </div>
+                                                <div class="me-4 w-75 bg-pulse-g
+rey" style="height: 16px"></div>
+                                                <div class="ms-auto bg-pulse-gre
+y" style="width: 35px; height: 16px"></div>
+
+                                            </div>
+                                            <div class="bg-pulse-grey w-100" sty
+le="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-75 mt-2"
+ style="height: 16px"></div>
+                                        </div>
+                                        <div class="d-flex flex-column p-2 bg-wh
+ite rounded mb-2">
+                                            <div class="d-flex align-items-cente
+r mb-2">
+                                                <div class="me-2">
+                                                    <div class="rounded-circle b
+g-pulse-grey" style="height: 35px; width: 35px"></div>
+                                                </div>
+                                                <div class="me-4 w-75 bg-pulse-g
+rey" style="height: 16px"></div>
+                                                <div class="ms-auto bg-pulse-gre
+y" style="width: 35px; height: 16px"></div>
+                                            </div>
+                                            <div class="bg-pulse-grey w-100" sty
+le="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-75 mt-2"
+ style="height: 16px"></div>
+                                        </div>
+                                        <div class="d-flex flex-column p-2 bg-wh
+ite rounded mb-2">
+                                            <div class="d-flex align-items-cente
+r mb-2">
+                                                <div class="me-2">
+                                                    <div class="rounded-circle b
+g-pulse-grey" style="height: 35px; width: 35px"></div>
+                                                </div>
+                                                <div class="me-4 w-75 bg-pulse-g
+rey" style="height: 16px"></div>
+                                                <div class="ms-auto bg-pulse-gre
+y" style="width: 35px; height: 16px"></div>
+                                            </div>
+                                            <div class="bg-pulse-grey w-100" sty
+le="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-75 mt-2"
+ style="height: 16px"></div>
+                                        </div>
+                                    </div>                                    <d
+iv class="mt-4">
+                                        <div class="mb-4">
+                                            <div class="mx-auto bg-white" style=
+"height: 25px; width: 100px"></div>
+                                        </div>
+                                        <div class="d-flex flex-column p-2 bg-wh
+ite rounded mb-2">
+                                            <div class="d-flex align-items-cente
+r mb-2">
+                                                <div class="me-2">
+                                                    <div class="rounded-circle b
+g-pulse-grey" style="height: 35px; width: 35px"></div>
+                                                </div>
+
+                                                <div class="me-4 w-75 bg-pulse-g
+rey" style="height: 16px"></div>
+                                                <div class="ms-auto bg-pulse-gre
+y" style="width: 35px; height: 16px"></div>
+                                            </div>
+                                            <div class="bg-pulse-grey w-100" sty
+le="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-75 mt-2"
+ style="height: 16px"></div>
+                                        </div>
+                                        <div class="d-flex flex-column p-2 bg-wh
+ite rounded mb-2">
+                                            <div class="d-flex align-items-cente
+r mb-2">
+                                                <div class="me-2">
+                                                    <div class="rounded-circle b
+g-pulse-grey" style="height: 35px; width: 35px"></div>
+                                                </div>
+                                                <div class="me-4 w-75 bg-pulse-g
+rey" style="height: 16px"></div>
+                                                <div class="ms-auto bg-pulse-gre
+y" style="width: 35px; height: 16px"></div>
+                                            </div>
+                                            <div class="bg-pulse-grey w-100" sty
+le="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-75 mt-2"
+ style="height: 16px"></div>
+                                        </div>
+                                        <div class="d-flex flex-column p-2 bg-wh
+ite rounded mb-2">
+                                            <div class="d-flex align-items-cente
+r mb-2">
+                                                <div class="me-2">
+                                                    <div class="rounded-circle b
+g-pulse-grey" style="height: 35px; width: 35px"></div>
+                                                </div>
+                                                <div class="me-4 w-75 bg-pulse-g
+rey" style="height: 16px"></div>
+                                                <div class="ms-auto bg-pulse-gre
+y" style="width: 35px; height: 16px"></div>
+                                            </div>
+                                            <div class="bg-pulse-grey w-100" sty
+le="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-75 mt-2"
+ style="height: 16px"></div>
+                                        </div>
+                                    </div>                                    <d
+iv class="mt-4">
+                                        <div class="mb-4">
+                                            <div class="mx-auto bg-white" style=
+"height: 25px; width: 100px"></div>
+                                        </div>
+                                        <div class="d-flex flex-column p-2 bg-wh
+ite rounded mb-2">
+                                            <div class="d-flex align-items-cente
+r mb-2">
+
+                                                <div class="me-2">
+                                                    <div class="rounded-circle b
+g-pulse-grey" style="height: 35px; width: 35px"></div>
+                                                </div>
+                                                <div class="me-4 w-75 bg-pulse-g
+rey" style="height: 16px"></div>
+                                                <div class="ms-auto bg-pulse-gre
+y" style="width: 35px; height: 16px"></div>
+                                            </div>
+                                            <div class="bg-pulse-grey w-100" sty
+le="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-75 mt-2"
+ style="height: 16px"></div>
+                                        </div>
+                                        <div class="d-flex flex-column p-2 bg-wh
+ite rounded mb-2">
+                                            <div class="d-flex align-items-cente
+r mb-2">
+                                                <div class="me-2">
+                                                    <div class="rounded-circle b
+g-pulse-grey" style="height: 35px; width: 35px"></div>
+                                                </div>
+                                                <div class="me-4 w-75 bg-pulse-g
+rey" style="height: 16px"></div>
+                                                <div class="ms-auto bg-pulse-gre
+y" style="width: 35px; height: 16px"></div>
+                                            </div>
+                                            <div class="bg-pulse-grey w-100" sty
+le="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-75 mt-2"
+ style="height: 16px"></div>
+                                        </div>
+                                        <div class="d-flex flex-column p-2 bg-wh
+ite rounded mb-2">
+                                            <div class="d-flex align-items-cente
+r mb-2">
+                                                <div class="me-2">
+                                                    <div class="rounded-circle b
+g-pulse-grey" style="height: 35px; width: 35px"></div>
+                                                </div>
+                                                <div class="me-4 w-75 bg-pulse-g
+rey" style="height: 16px"></div>
+                                                <div class="ms-auto bg-pulse-gre
+y" style="width: 35px; height: 16px"></div>
+                                            </div>
+                                            <div class="bg-pulse-grey w-100" sty
+le="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-75 mt-2"
+ style="height: 16px"></div>
+                                        </div>
+                                    </div>                                    <d
+iv class="mt-4">
+                                        <div class="mb-4">
+                                            <div class="mx-auto bg-white" style=
+"height: 25px; width: 100px"></div>
+
+                                        </div>
+                                        <div class="d-flex flex-column p-2 bg-wh
+ite rounded mb-2">
+                                            <div class="d-flex align-items-cente
+r mb-2">
+                                                <div class="me-2">
+                                                    <div class="rounded-circle b
+g-pulse-grey" style="height: 35px; width: 35px"></div>
+                                                </div>
+                                                <div class="me-4 w-75 bg-pulse-g
+rey" style="height: 16px"></div>
+                                                <div class="ms-auto bg-pulse-gre
+y" style="width: 35px; height: 16px"></div>
+                                            </div>
+                                            <div class="bg-pulse-grey w-100" sty
+le="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-75 mt-2"
+ style="height: 16px"></div>
+                                        </div>
+                                        <div class="d-flex flex-column p-2 bg-wh
+ite rounded mb-2">
+                                            <div class="d-flex align-items-cente
+r mb-2">
+                                                <div class="me-2">
+                                                    <div class="rounded-circle b
+g-pulse-grey" style="height: 35px; width: 35px"></div>
+                                                </div>
+                                                <div class="me-4 w-75 bg-pulse-g
+rey" style="height: 16px"></div>
+                                                <div class="ms-auto bg-pulse-gre
+y" style="width: 35px; height: 16px"></div>
+                                            </div>
+                                            <div class="bg-pulse-grey w-100" sty
+le="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-75 mt-2"
+ style="height: 16px"></div>
+                                        </div>
+                                        <div class="d-flex flex-column p-2 bg-wh
+ite rounded mb-2">
+                                            <div class="d-flex align-items-cente
+r mb-2">
+                                                <div class="me-2">
+                                                    <div class="rounded-circle b
+g-pulse-grey" style="height: 35px; width: 35px"></div>
+                                                </div>
+                                                <div class="me-4 w-75 bg-pulse-g
+rey" style="height: 16px"></div>
+                                                <div class="ms-auto bg-pulse-gre
+y" style="width: 35px; height: 16px"></div>
+                                            </div>
+                                            <div class="bg-pulse-grey w-100" sty
+le="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-75 mt-2"
+ style="height: 16px"></div>
+                                        </div>
+                                    </div>
+                                    </div>                                    <d
+iv class="mt-4">
+                                        <div class="mb-4">
+                                            <div class="mx-auto bg-white" style=
+"height: 25px; width: 100px"></div>
+                                        </div>
+                                        <div class="d-flex flex-column p-2 bg-wh
+ite rounded mb-2">
+                                            <div class="d-flex align-items-cente
+r mb-2">
+                                                <div class="me-2">
+                                                    <div class="rounded-circle b
+g-pulse-grey" style="height: 35px; width: 35px"></div>
+                                                </div>
+                                                <div class="me-4 w-75 bg-pulse-g
+rey" style="height: 16px"></div>
+                                                <div class="ms-auto bg-pulse-gre
+y" style="width: 35px; height: 16px"></div>
+                                            </div>
+                                            <div class="bg-pulse-grey w-100" sty
+le="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-75 mt-2"
+ style="height: 16px"></div>
+                                        </div>
+                                        <div class="d-flex flex-column p-2 bg-wh
+ite rounded mb-2">
+                                            <div class="d-flex align-items-cente
+r mb-2">
+                                                <div class="me-2">
+                                                    <div class="rounded-circle b
+g-pulse-grey" style="height: 35px; width: 35px"></div>
+                                                </div>
+                                                <div class="me-4 w-75 bg-pulse-g
+rey" style="height: 16px"></div>
+                                                <div class="ms-auto bg-pulse-gre
+y" style="width: 35px; height: 16px"></div>
+                                            </div>
+                                            <div class="bg-pulse-grey w-100" sty
+le="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-75 mt-2"
+ style="height: 16px"></div>
+                                        </div>
+                                        <div class="d-flex flex-column p-2 bg-wh
+ite rounded mb-2">
+                                            <div class="d-flex align-items-cente
+r mb-2">
+                                                <div class="me-2">
+                                                    <div class="rounded-circle b
+g-pulse-grey" style="height: 35px; width: 35px"></div>
+                                                </div>
+                                                <div class="me-4 w-75 bg-pulse-g
+rey" style="height: 16px"></div>
+                                                <div class="ms-auto bg-pulse-gre
+y" style="width: 35px; height: 16px"></div>
+                                            </div>
+                                            <div class="bg-pulse-grey w-100" sty
+le="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-100 mt-2
+" style="hei
+" style="height: 16px"></div>
+                                            <div class="bg-pulse-grey w-75 mt-2"
+ style="height: 16px"></div>
+                                        </div>
+                                    </div>                                </div>
+                            </div>                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="hidden"
+                    aria-hidden="true"
+                    data-region="view-group-info"
+                >
+                    <div
+                        class="pt-3 h-100 d-flex flex-column"
+                        data-region="group-info-content-container"
+                        style="overflow-y: auto"
+                    ></div>
+                </div>                <div class="h-100 view-overview-body" aria
+-hidden="false" data-region="view-overview"  data-user-id="2">
+                    <div id="message-drawer-view-overview-container-6a1b4d7d2666
+36a1b4d7cdd44813" class="d-flex flex-column h-100" style="overflow-y: auto">
+
+
+                            <div
+                                class="section border-0 card rounded-0"
+                                data-region="view-overview-favourites"
+                            >
+                                <div id="view-overview-favourites-toggle" class=
+"card-header rounded-0" data-region="toggle">
+                                    <button
+                                        class="btn btn-link w-100 text-start p-1
+ p-sm-2 d-flex rounded-0 align-items-center overview-section-toggle collapsed"
+                                        data-bs-toggle="collapse"
+                                        data-bs-target="#view-overview-favourite
+s-target-6a1b4d7d266636a1b4d7cdd44813"
+                                        aria-expanded="false"
+                                        aria-controls="view-overview-favourites-
+target-6a1b4d7d266636a1b4d7cdd44813"
+                                    >
+                                        <span class="collapsed-icon-container">
+                                            <span class="dir-rtl-hide"><i class=
+"icon fa fa-chevron-right fa-fw " aria-hidden="true" ></i></span>
+                                            <span class="dir-ltr-hide"><i class=
+"icon fa fa-chevron-left fa-fw " aria-hidden="true" ></i></span>
+                                        </span>
+                                        <span class="expanded-icon-container">
+                                            <i class="icon fa fa-chevron-down fa
+-fw " aria-hidden="true" ></i>
+                                        </span>
+                                        <span class="fw-bold ms-1">Starred</span
+>
+                                        <small
+                                            class="hidden ms-1"
+                                            data-region="section-total-count-con
+tainer" aria-labelledby="view-overview-favourites-total-count-label"
+                                        >
+                                            (<span aria-hidden="true" data-regio
+n="section-total-count"></span>)
+                                            <span class="visually-hidden" id="vi
+ew-overview-favourites-total-count-label">
+                                                 total conversations
+                                            </span>
+                                        </small>
+                                        <span class="hidden ms-2" data-region="l
+oading-icon-container">
+                                            <span class="loading-icon icon-no-ma
+rgin ">
+                                                <i class="icon fa fa-spinner fa-
+spin fa-fw "  title="Loading" role="img" aria-label="Loading"></i>
+                                            </span>
+                                        </span>
+                                        <span
+
+                                            class="hidden badge rounded-pill bg-
+primary text-white ms-auto"
+                                            data-region="section-unread-count-co
+ntainer" aria-labelledby="view-overview-favourites-unread-count-label"
+                                        >
+                                            <span aria-hidden="true" data-region
+="section-unread-count"></span>
+                                            <span class="visually-hidden" id="vi
+ew-overview-favourites-unread-count-label">
+                                                There are  unread conversations
+                                            </span>
+                                        </span>
+                                    </button>
+                                </div>
+                                                            <div
+                                class="collapse border-bottom  lazy-load-list"
+                                aria-live="polite"
+                                data-region="lazy-load-list"
+                                data-user-id="2"
+                                            id="view-overview-favourites-target-
+6a1b4d7d266636a1b4d7cdd44813"
+            aria-labelledby="view-overview-favourites-toggle"
+            data-bs-parent="#message-drawer-view-overview-container-6a1b4d7d2666
+36a1b4d7cdd44813"
+
+                            >
+
+                                <div class="hidden text-center p-2" data-region=
+"empty-message-container">
+                                            <p class="text-muted mt-2">No starre
+d conversations</p>
+
+                                </div>
+                                <div class="hidden list-group" data-region="cont
+ent-container">
+
+                                </div>
+                                <div class="list-group" data-region="placeholder
+-container">
+                                            <div class="text-center py-2"><span
+class="loading-icon icon-no-margin ">
+    <i class="icon fa fa-spinner fa-spin fa-fw "  title="Loading" role="img" ari
+a-label="Loading"></i>
+</span>
+</div>
+
+                                </div>
+                                <div class="w-100 text-center p-3 hidden" data-r
+egion="loading-icon-container" >
+                                    <span class="loading-icon icon-no-margin ">
+                                        <i class="icon fa fa-spinner fa-spin fa-
+fw "  title="Loading" role="img" aria-label="Loading"></i>
+                                    </span>
+                                </div>
+                            </div>
+                            </div>
+
+
+                            <div
+                                class="section border-0 card rounded-0"
+                                data-region="view-overview-group-messages"
+                            >
+                                <div id="view-overview-group-messages-toggle" cl
+ass="card-header rounded-0" data-region="toggle">
+                                    <button
+                                        class="btn btn-link w-100 text-start p-1
+ p-sm-2 d-flex rounded-0 align-items-center overview-section-toggle collapsed"
+                                        data-bs-toggle="collapse"
+                                        data-bs-target="#view-overview-group-mes
+sages-target-6a1b4d7d266636a1b4d7cdd44813"
+                                        aria-expanded="false"
+                                        aria-controls="view-overview-group-messa
+ges-target-6a1b4d7d266636a1b4d7cdd44813"
+                                    >
+                                        <span class="collapsed-icon-container">
+                                            <span class="dir-rtl-hide"><i class=
+"icon fa fa-chevron-right fa-fw " aria-hidden="true" ></i></span>
+                                            <span class="dir-ltr-hide"><i class=
+"icon fa fa-chevron-left fa-fw " ari
+"icon fa fa-chevron-left fa-fw " aria-hidden="true" ></i></span>
+                                        </span>
+                                        <span class="expanded-icon-container">
+                                            <i class="icon fa fa-chevron-down fa
+-fw " aria-hidden="true" ></i>
+                                        </span>
+                                        <span class="fw-bold ms-1">Group</span>
+                                        <small
+                                            class="hidden ms-1"
+                                            data-region="section-total-count-con
+tainer" aria-labelledby="view-overview-group-messages-total-count-label"
+                                        >
+                                            (<span aria-hidden="true" data-regio
+n="section-total-count"></span>)
+                                            <span class="visually-hidden" id="vi
+ew-overview-group-messages-total-count-label">
+                                                 total conversations
+                                            </span>
+                                        </small>
+                                        <span class="hidden ms-2" data-region="l
+oading-icon-container">
+                                            <span class="loading-icon icon-no-ma
+rgin ">
+                                                <i class="icon fa fa-spinner fa-
+spin fa-fw "  title="Loading" role="img" aria-label="Loading"></i>
+                                            </span>
+                                        </span>
+                                        <span
+                                            class="hidden badge rounded-pill bg-
+primary text-white ms-auto"
+                                            data-region="section-unread-count-co
+ntainer" aria-labelledby="view-overview-group-messages-unread-count-label"
+                                        >
+                                            <span aria-hidden="true" data-region
+="section-unread-count"></span>
+                                            <span class="visually-hidden" id="vi
+ew-overview-group-messages-unread-count-label">
+                                                There are  unread conversations
+                                            </span>
+                                        </span>
+                                    </button>
+                                </div>
+                                                            <div
+                                class="collapse border-bottom  lazy-load-list"
+                                aria-live="polite"
+                                data-region="lazy-load-list"
+                                data-user-id="2"
+                                            id="view-overview-group-messages-tar
+get-6a1b4d7d266636a1b4d7cdd44813"
+            aria-labelledby="view-overview-group-messages-toggle"
+            data-bs-parent="#message-drawer-view-overview-container-6a1b4d7d2666
+36a1b4d7cdd44813"
+
+                            >
+
+                                <div class="hidden text-center p-2" data-region=
+"empty-message-container">
+                                            <p class="text-muted mt-2">No group
+conversations</p>
+
+                                </div>
+                                <div class="hidden list-group" data-region="cont
+ent-container">
+
+                                </div>
+                                <div class="list-group" data-region="placeholder
+-container">
+                                            <div class="text-center py-2"><span
+class="loading-icon icon-no-margin ">
+    <i class="icon fa fa-spinner fa-spin fa-fw "  title="Loading" role="img" ari
+a-label="Loading"></i>
+</span>
+</div>
+
+                                </div>
+                                <div class="w-100 text-center p-3 hidden" data-r
+egion="loading-icon-container" >
+                                    <span class="loading-icon icon-no-margin ">
+
+                                        <i class="icon fa fa-spinner fa-spin fa-
+fw "  title="Loading" role="img" aria-label="Loading"></i>
+                                    </span>
+                                </div>
+                            </div>
+                            </div>
+
+
+                            <div
+                                class="section border-0 card rounded-0"
+                                data-region="view-overview-messages"
+                            >
+                                <div id="view-overview-messages-toggle" class="c
+ard-header rounded-0" data-region="toggle">
+                                    <button
+                                        class="btn btn-link w-100 text-start p-1
+ p-sm-2 d-flex rounded-0 align-items-center overview-section-toggle collapsed"
+                                        data-bs-toggle="collapse"
+                                        data-bs-target="#view-overview-messages-
+target-6a1b4d7d266636a1b4d7cdd44813"
+                                        aria-expanded="false"
+                                        aria-controls="view-overview-messages-ta
+rget-6a1b4d7d266636a1b4d7cdd44813"
+                                    >
+                                        <span class="collapsed-icon-container">
+                                            <span class="dir-rtl-hide"><i class=
+"icon fa fa-chevron-right fa-fw " aria-hidden="true" ></i></span>
+                                            <span class="dir-ltr-hide"><i class=
+"icon fa fa-chevron-left fa-fw " aria-hidden="true" ></i></span>
+                                        </span>
+                                        <span class="expanded-icon-container">
+                                            <i class="icon fa fa-chevron-down fa
+-fw " aria-hidden="true" ></i>
+                                        </span>
+                                        <span class="fw-bold ms-1">Private</span
+>
+                                        <small
+                                            class="hidden ms-1"
+                                            data-region="section-total-count-con
+tainer" aria-labelledby="view-overview-messages-total-count-label"
+                                        >
+                                            (<span aria-hidden="true" data-regio
+n="section-total-count"></span>)
+                                            <span class="visually-hidden" id="vi
+ew-overview-messages-total-count-label">
+                                                 total conversations
+                                            </span>
+                                        </small>
+                                        <span class="hidden ms-2" data-region="l
+oading-icon-container">
+                                            <span class="loading-icon icon-no-ma
+rgin ">
+                                                <i class="icon fa fa-spinner fa-
+spin fa-fw "  title="Loading" role="img" aria-label="Loading"></i>
+                                            </span>
+                                        </span>
+                                        <span
+                                            class="hidden badge rounded-pill bg-
+primary text-white ms-auto"
+                                            data-region="section-unread-count-co
+ntainer" aria-labelledby="view-overview-messages-unread-count-label"
+                                        >
+                                            <span aria-hidden="true" data-region
+="section-unread-count"></span>
+                                            <span class="visually-hidden" id="vi
+ew-overview-messages-unread-count-label">
+                                                There are  unread conversations
+                                            </span>
+                                        </span>
+                                    </button>
+                                </div>
+
+                                                            <div
+                                class="collapse border-bottom  lazy-load-list"
+                                aria-live="polite"
+                                data-region="lazy-load-list"
+                                data-user-id="2"
+                                            id="view-overview-messages-target-6a
+1b4d7d266636a1b4d7cdd44813"
+            aria-labelledby="view-overview-messages-toggle"
+            data-bs-parent="#message-drawer-view-overview-container-6a1b4d7d2666
+36a1b4d7cdd44813"
+
+                            >
+
+                                <div class="hidden text-center p-2" data-region=
+"empty-message-container">
+                                            <p class="text-muted mt-2">No privat
+e conversations</p>
+
+                                </div>
+                                <div class="hidden list-group" data-region="cont
+ent-container">
+
+                                </div>
+                                <div class="list-group" data-region="placeholder
+-container">
+                                            <div class="text-center py-2"><span
+class="loading-icon icon-no-margin ">
+    <i class="icon fa fa-spinner fa-spin fa-fw "  title="Loading" role="img" ari
+a-label="Loading"></i>
+</span>
+</div>
+
+                                </div>
+                                <div class="w-100 text-center p-3 hidden" data-r
+egion="loading-icon-container" >
+                                    <span class="loading-icon icon-no-margin ">
+                                        <i class="icon fa fa-spinner fa-spin fa-
+fw "  title="Loading" role="img" aria-label="Loading"></i>
+                                    </span>
+                                </div>
+                            </div>
+                            </div>
+                    </div>
+                </div>
+
+                <div
+                    data-region="view-search"
+                    aria-hidden="true"
+                    class="h-100 hidden"
+                    data-user-id="2"
+                    data-users-offset="0"
+                    data-messages-offset="0"
+                    style="overflow-y: auto"
+
+                >
+                    <div class="hidden" data-region="search-results-container" s
+tyle="overflow-y: auto">
+
+                        <div class="d-flex flex-column">
+                            <div class="mb-3 bg-white" data-region="all-contacts
+-container">
+                                <div data-region="contacts-container"  class="pt
+-2">
+                                    <h3 class="h6 px-2">Contacts</h3>
+                                    <div class="list-group" data-region="list"><
+/div>
+                                </div>
+                                <div data-region="non-contacts-container" class=
+"pt-2 border-top">
+                                    <h3 class="h6 px-2">Non-contacts</h3>
+                                    <div class="list-group" data-region="list"><
+/div>
+                                </div>
+                                <div class="text-end">
+                                    <button class="btn btn-link text-primary" da
+ta-action="load-more-users">
+                                        <span data-region="button-text">Load mor
+e</span>
+                                        <span data-region="loading-icon-containe
+r" class="hidden"><span class="loading-icon icon-no-margin ">
+    <i class="icon fa fa-spinner fa-spin fa-fw "  title="Loading" role="img" ari
+a-label="Loading"></i>
+</span>
+</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="bg-white" data-region="messages-containe
+r">
+                                <h3 class="h6 px-2 pt-2">Messages</h3>
+                                <div class="list-group" data-region="list"></div
+>
+
+                                <div class="text-end">
+                                    <button class="btn btn-link text-primary" da
+ta-action="load-more-messages">
+                                        <span data-region="button-text">Load mor
+e</span>
+                                        <span data-region="loading-icon-containe
+r" class="hidden"><span class="loading-icon icon-no-margin ">
+    <i class="icon fa fa-spinner fa-spin fa-fw "  title="Loading" role="img" ari
+a-label="Loading"></i>
+</span>
+</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <p class="hidden p-3 text-center" data-region="no-re
+sults-container">No results</p>
+                        </div>                    </div>
+                    <div class="hidden" data-region="loading-placeholder">
+                        <div class="text-center pt-3 icon-size-4"><span class="l
+oading-icon icon-no-margin ">
+    <i class="icon fa fa-spinner fa-spin fa-fw "  title="Loading" role="img" ari
+a-label="Loading"></i>
+</span>
+</div>
+                    </div>
+                    <div class="p-3 text-center" data-region="empty-message-cont
+ainer">
+                        <p>Search people and messages</p>
+                    </div>
+                </div>
+                <div class="h-100 hidden bg-white" aria-hidden="true" data-regio
+n="view-settings">
+                    <div class="hidden" data-region="content-container">
+
+                        <div data-region="settings" class="p-3">
+                            <h3 class="h6 fw-bold">Privacy</h3>
+                            <p>You can restrict who can message you</p>
+                            <div data-preference="blocknoncontacts" class="mb-3"
+>
+                                <fieldset>
+                                    <legend class="visually-hidden">Accept messa
+ges from:</legend>
+                                        <div class="form-check mb-2">
+                                            <input
+                                                type="radio"
+                                                name="message_blocknoncontacts"
+                                                class="form-check-input"
+                                                id="block-noncontacts-6a1b4d7d26
+6636a1b4d7cdd44813-1"
+                                                value="1"
+                                            >
+                                            <label class="form-check-label ms-2"
+ for="block-noncontacts-6a1b4d7d266636a1b4d7cdd44813-1">
+                                                My contacts only
+                                            </label>
+                                        </div>
+                                        <div class="form-check mb-2">
+                                            <input
+                                                type="radio"
+                                                name="message_blocknoncontacts"
+                                                class="form-check-input"
+                                                id="block-noncontacts-6a1b4d7d26
+6636a1b4d7cdd44813-0"
+                                                value="0"
+                                            >
+                                            <label class="form-check-label ms-2"
+ for="block-noncontacts-6a1b4d7d266636a1b4d7cdd44813-0">
+                                                My contacts and anyone in my cou
+rses
+                                            </label>
+                                        </div>
+                                </fieldset>
+                            </div>
+
+                            <div class="hidden" data-region="notification-prefer
+ence-container" role="group" aria-labelledby="notification-preferences-header-6a
+1b4d7d266636a1b4d7cdd44813">
+                                <h3 class="mb-2 mt-4 h6 fw-bold" id="notific
+                                <h3 class="mb-2 mt-4 h6 fw-bold" id="notificatio
+n-preferences-header-6a1b4d7d266636a1b4d7cdd44813">Notification preferences</h3>
+                            </div>
+
+                            <h3 class="mb-2 mt-4 h6 fw-bold">General</h3>
+                            <div data-preference="entertosend">
+                                <div class="form-check form-switch">
+                                    <input type="checkbox" class="form-check-inp
+ut" id="enter-to-send-6a1b4d7d266636a1b4d7cdd44813" checked>
+                                    <label class="form-check-label" for="enter-t
+o-send-6a1b4d7d266636a1b4d7cdd44813">
+                                        Use enter to send
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div data-region="placeholder-container">
+
+                        <div class="d-flex flex-column p-3">
+                            <div class="w-25 bg-pulse-grey h6" style="height: 18
+px"></div>
+                            <div class="w-75 bg-pulse-grey mb-4" style="height:
+18px"></div>
+                            <div class="mb-3">
+                                <div class="w-100 d-flex mb-3">
+                                    <div class="bg-pulse-grey rounded-circle" st
+yle="width: 18px; height: 18px"></div>
+                                    <div class="bg-pulse-grey w-50 ms-2" style="
+height: 18px"></div>
+                                </div>
+                                <div class="w-100 d-flex mb-3">
+                                    <div class="bg-pulse-grey rounded-circle" st
+yle="width: 18px; height: 18px"></div>
+                                    <div class="bg-pulse-grey w-50 ms-2" style="
+height: 18px"></div>
+                                </div>
+                                <div class="w-100 d-flex mb-3">
+                                    <div class="bg-pulse-grey rounded-circle" st
+yle="width: 18px; height: 18px"></div>
+                                    <div class="bg-pulse-grey w-50 ms-2" style="
+height: 18px"></div>
+                                </div>
+                            </div>
+                            <div class="w-50 bg-pulse-grey h6 mb-3 mt-2" style="
+height: 18px"></div>
+                            <div class="mb-4">
+                                <div class="w-100 d-flex mb-2 align-items-center
+">
+                                    <div class="bg-pulse-grey w-25" style="width
+: 18px; height: 27px"></div>
+                                    <div class="bg-pulse-grey w-25 ms-2" style="
+height: 18px"></div>
+                                </div>
+                                <div class="w-100 d-flex mb-2 align-items-center
+">
+                                    <div class="bg-pulse-grey w-25" style="width
+: 18px; height: 27px"></div>
+                                    <div class="bg-pulse-grey w-25 ms-2" style="
+height: 18px"></div>
+                                </div>
+                            </div>
+                            <div class="w-25 bg-pulse-grey h6 mb-3 mt-2" style="
+height: 18px"></div>
+                            <div class="mb-3">
+                                <div class="w-100 d-flex mb-2 align-items-center
+">
+                                    <div class="bg-pulse-grey w-25" style="width
+: 18px; height: 27px"></div>
+                                    <div class="bg-pulse-grey w-50 ms-2" style="
+height: 18px"></div>
+                                </div>
+                            </div>
+                        </div>                    </div>
+                </div>            </div>
+            <div class="footer-container position-relative" data-region="footer-
+container">
+
+                <div
+                    class="hidden border-top bg-white position-relative"
+                    aria-hidden="true"
+                    data-region="view-conversation"
+                    data-enter-to-send="1"
+
+                >
+                    <div class="hidden p-sm-2" data-region="content-messages-foo
+ter-container">
+
+                            <div
+                                class="emoji-auto-complete-container w-100 hidde
+n"
+                                data-region="emoji-auto-complete-container"
+                                aria-live="polite"
+                                aria-hidden="true"
+                            >
+                            </div>
+                        <div class="d-flex mt-sm-1">
+                            <textarea
+                                dir="auto"
+                                data-region="send-message-txt"
+                                class="form-control bg-light"
+                                rows="3"
+                                data-auto-rows
+                                data-min-rows="3"
+                                data-max-rows="5"
+                                aria-label="Write a message..."
+                                placeholder="Write a message..."
+                                style="resize: none"
+                                maxlength="4096"
+                            ></textarea>
+
+                            <div class="position-relative d-flex flex-column">
+                                    <div
+                                        data-region="emoji-picker-container"
+                                        class="emoji-picker-container hidden"
+                                        aria-hidden="true"
+                                    >
+
+                                        <div
+                                            data-region="emoji-picker"
+                                            class="card shadow emoji-picker"
+                                        >
+                                            <div class="card-header px-1 pt-1 pb
+-0 d-flex justify-content-between flex-shrink-0">
+                                                <button
+                                                    class="btn btn-outline-secon
+dary icon-no-margin category-button rounded-0 selected"
+                                                    data-action="show-category"
+                                                    data-category="Recent"
+                                                    title="Recent"
+                                                >
+                                                    <i class="icon fa-regular fa
+-clock fa-fw " aria-hidden="true" ></i>
+                                                </button>
+                                                <button
+                                                    class="btn btn-outline-secon
+dary icon-no-margin category-button rounded-0"
+                                                    data-action="show-category"
+                                                    data-category="Smileys & Emo
+tion"
+                                                    title="Smileys & emotion"
+                                                >
+                                                    <i class="icon fa-regular fa
+-face-smile fa-fw " aria-hidden="true" ></i>
+                                                </button>
+                                                <button
+                                                    class="btn btn-outline-secon
+dary icon-no-margin category-button rounded-0"
+                                                    data-action="show-category"
+                                                    data-category="People & Body
+"
+                                                    title="People & body"
+                                                >
+                                                    <i class="icon fa fa-person
+fa-fw " aria-hidden="true" ></i>
+                                                </button>
+                                                <button
+
+                                                    class="btn btn-outline-secon
+dary icon-no-margin category-button rounded-0"
+                                                    data-action="show-category"
+                                                    data-category="Animals & Nat
+ure"
+                                                    title="Animals & nature"
+                                                >
+                                                    <i class="icon fa fa-leaf fa
+-fw " aria-hidden="true" ></i>
+                                                </button>
+                                                <button
+                                                    class="btn btn-outline-secon
+dary icon-no-margin category-button rounded-0"
+                                                    data-action="show-category"
+                                                    data-category="Food & Drink"
+                                                    title="Food & drink"
+                                                >
+                                                    <i class="icon fa fa-pizza-s
+lice fa-fw " aria-hidden="true" ></i>
+                                                </button>
+                                                <button
+                                                    class="btn btn-outline-secon
+dary icon-no-margin category-button rounded-0"
+                                                    data-action="show-category"
+                                                    data-category="Travel & Plac
+es"
+                                                    title="Travel & places"
+                                                >
+                                                    <i class="icon fa fa-plane f
+a-fw " aria-hidden="true" ></i>
+                                                </button>
+                                                <button
+                                                    class="btn btn-outline-secon
+dary icon-no-margin category-button rounded-0"
+                                                    data-action="show-category"
+                                                    data-category="Activities"
+                                                    title="Activities"
+                                                >
+                                                    <i class="icon fa fa-futbol
+fa-fw " aria-hidden="true" ></i>
+                                                </button>
+                                                <button
+                                                    class="btn btn-outline-secon
+dary icon-no-margin category-button rounded-0"
+                                                    data-action="show-category"
+                                                    data-category="Objects"
+                                                    title="Objects"
+                                                >
+                                                    <i class="icon fa fa-hammer
+fa-fw " aria-hidden="true" ></i>
+                                                </button>
+                                                <button
+                                                    class="btn btn-outline-secon
+dary icon-no-margin category-button rounded-0"
+                                                    data-action="show-category"
+                                                    data-category="Symbols"
+                                                    title="Symbols"
+                                                >
+                                                    <i class="icon fa fa-peace f
+a-fw " aria-hidden="true" ></i>
+                                                </button>
+                                                <button
+                                                    class="btn btn-outline-secon
+dary icon-no-margin category-button rounded-0"
+                                                    data-action="show-category"
+
+                                                    data-category="Flags"
+                                                    title="Flags"
+                                                >
+                                                    <i class="icon fa fa-flag fa
+-fw " aria-hidden="true" ></i>
+                                                </button>
+                                            </div>
+                                            <div class="card-body p-2 d-flex fle
+x-column overflow-hidden">
+                                                <div class="input-group mb-1 fle
+x-shrink-0">
+                                                    <span class="input-group-tex
+t pe-0 bg-white text-muted">
+                                                        <i class="icon fa fa-mag
+nifying-glass fa-fw " aria-hidden="true" ></i>
+                                                    </span>
+                                                    <input
+                                                        type="text"
+                                                        class="form-control bord
+er-start-0"
+                                                        placeholder="Search"
+                                                        aria-label="Search"
+                                                        data-region="search-inpu
+t"
+                                                    >
+                                                </div>
+                                                <div class="flex-grow-1 overflow
+-auto emojis-container h-100" data-region="emojis-container">
+                                                    <div class="position-relativ
+e" data-region="row-container"></div>
+                                                </div>
+                                                <div class="flex-grow-1 overflow
+-auto search-results-container h-100 hidden" data-region="search-results-contain
+er">
+                                                    <div class="position-relativ
+e" data-region="row-container"></div>
+                                                </div>
+                                            </div>
+                                            <div
+                                                class="card-footer d-flex flex-s
+hrink-0"
+                                                data-region="footer"
+                                            >
+                                                <div class="emoji-preview" data-
+region="emoji-preview"></div>
+                                                <div data-region="emoji-short-na
+me" class="emoji-short-name text-muted text-wrap ms-2"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button
+                                        class="btn btn-icon ms-1"
+                                        aria-label="Toggle emoji picker"
+                                        data-action="toggle-emoji-picker"
+                                    >
+                                        <i class="icon fa-regular fa-face-smile
+fa-fw " aria-hidden="true" ></i>
+                                    </button>
+                                <button
+                                    class="btn btn-icon ms-1 mt-auto"
+                                    aria-label="Send message"
+                                    data-action="send-message"
+                                >
+                                    <span data-region="send-icon-container"><i c
+lass="icon fa-regular fa-paper-plane fa-fw " aria-hidden="true" ></i></span>
+                                    <span class="hidden" data-region="loading-ic
+on-container"><span class="loading-icon icon-no-margin ">
+    <i class="icon fa fa-spinner fa-spin fa-fw "  title="Loading" role="img" ari
+a-label="Loading"></i>
+</span>
+</span>
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="hidden p-sm-2" data-region="content-messages-foo
+ter-edit-mode-container">
+
+                        <div class="d-flex p-3 justify-content-end">
+                            <button
+                                class="btn btn-icon my-1 icon-size-4"
+                                data-action="delete-selected-messages"
+                                data-bs-toggle="tooltip"
+                                data-bs-placement="top"
+                                title="Delete selected messages"
+                            >
+                                <span data-region="icon-container"><i class="ico
+n fa fa-trash-can fa-fw " aria-hidden="true" ></i></span>
+                                <span class="hidden" data-region="loading-icon-c
+ontainer"><span class="loading-icon icon-no-margin ">
+    <i class="icon fa fa-spinner fa-spin fa-fw "  title="Loading" role="img" ari
+a-label="Loading"></i>
+</span>
+</span>
+                                <span class="visually-hidden">Delete selected me
+ssages</span>
+                            </button>
+                        </div>                    </div>
+                    <div class="hidden bg-secondary p-sm-3" data-region="content
+-messages-footer-require-contact-container">
+
+                        <div class="p-3 bg-white">
+                            <p data-region="title"></p>
+                            <p class="text-muted" data-region="text"></p>
+                            <button type="button" class="btn btn-primary w-100"
+data-action="request-add-contact">
+                                <span data-region="dialogue-button-text">Send co
+ntact request</span>
+                                <span class="hidden" data-region="loading-icon-c
+ontainer"><span class="loading-icon icon-no-margin ">
+    <i class="icon fa fa-spinner fa-spin fa-fw "  title="Loading" role="img" ari
+a-label="Loading"></i>
+</span>
+</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="hidden bg-secondary p-sm-3" data-region="content
+-messages-footer-require-unblock-container">
+
+                        <div class="p-3 bg-white">
+                            <p class="text-muted" data-region="text">You have bl
+ocked this user.</p>
+                            <button type="button" class="btn btn-primary w-100"
+data-action="request-unblock">
+                                <span data-region="dialogue-button-text">Unblock
+ user</span>
+                                <span class="hidden" data-region="loading-icon-c
+ontainer"><span class="loading-icon icon-no-margin ">
+    <i class="icon fa fa-spinner fa-spin fa-fw "  title="Loading" role="img" ari
+a-label="Loading"></i>
+</span>
+</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="p-sm-2" data-region="placeholder-container">
+                        <div class="d-flex">
+                            <div class="bg-pulse-grey w-100" style="height: 80px
+"></div>
+                            <div class="mx-2 mb-2 align-self-end bg-pulse-grey"
+style="height: 20px; width: 20px"></div>
+                        </div>                    </div>
+                    <div
+                        class="hidden position-absolute z-index-1"
+                        data-region="confirm-dialogue-container"
+                        style="top: -1px; bottom: 0; right: 0; left: 0; backgrou
+nd: rgba(0,0,0,0.3);"
+                    ></div>
+                </div>                    <div data-region="view-overview" class
+="text-center">
+                        <a href="http://localhost:8080/message/index.php">
+                            See all
+                        </a>
+                    </div>
+            </div>
+        </div>
+
+</div>
+</div>
+
+
+</body></html>
